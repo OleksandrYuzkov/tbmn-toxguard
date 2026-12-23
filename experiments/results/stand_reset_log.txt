@@ -1,0 +1,291 @@
+ Container lab-oracle-1 Stopping 
+ Container lab-oracle-1 Stopped 
+ Container lab-oracle-1 Removing 
+ Container lab-oracle-1 Removed 
+ Container lab-api-1 Stopping 
+ Container lab-api-1 Stopped 
+ Container lab-api-1 Removing 
+ Container lab-api-1 Removed 
+ Container lab-db-1 Stopping 
+ Container lab-ml-1 Stopping 
+ Container lab-deployer-1 Stopping 
+ Container lab-deployer-1 Stopped 
+ Container lab-deployer-1 Removing 
+ Container lab-deployer-1 Removed 
+ Container lab-chain-1 Stopping 
+ Container lab-db-1 Stopped 
+ Container lab-db-1 Removing 
+ Container lab-db-1 Removed 
+ Container lab-ml-1 Stopped 
+ Container lab-ml-1 Removing 
+ Container lab-ml-1 Removed 
+ Container lab-chain-1 Stopped 
+ Container lab-chain-1 Removing 
+ Container lab-chain-1 Removed 
+ Network lab_default Removing 
+ Volume lab_pgdata Removing 
+ Volume lab_deployments Removing 
+ Volume lab_deployments Removed 
+ Volume lab_pgdata Removed 
+ Network lab_default Removed 
+ Image lab-chain Building 
+ Image lab-deployer Building 
+ Image lab-ml Building 
+ Image lab-api Building 
+ Image lab-oracle Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.32kB 0.0s done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile.py
+#2 transferring dockerfile: 464B done
+#2 DONE 0.0s
+
+#3 [chain internal] load build definition from Dockerfile
+#3 transferring dockerfile: 365B done
+#3 DONE 0.0s
+
+#4 [oracle internal] load metadata for docker.io/library/python:3.12-slim
+#4 DONE 0.9s
+
+#5 [deployer internal] load metadata for docker.io/library/node:22-slim
+#5 DONE 0.9s
+
+#6 [oracle internal] load .dockerignore
+#6 transferring context: 293B done
+#6 DONE 0.0s
+
+#7 [deployer internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [ml  1/12] FROM docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
+#8 resolve docker.io/library/python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14 0.1s done
+#8 DONE 0.1s
+
+#9 [chain 1/9] FROM docker.io/library/node:22-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e
+#9 resolve docker.io/library/node:22-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e 0.0s done
+#9 DONE 0.1s
+
+#10 [ml internal] load build context
+#10 ...
+
+#11 [chain internal] load build context
+#11 transferring context: 415.06kB 0.2s done
+#11 DONE 0.2s
+
+#12 [deployer 2/9] WORKDIR /app
+#12 CACHED
+
+#13 [deployer 3/9] COPY package.json package-lock.json ./
+#13 CACHED
+
+#14 [deployer 5/9] COPY hardhat.config.js .solcover.js ./
+#14 CACHED
+
+#15 [deployer 4/9] RUN npm ci --no-audit --no-fund
+#15 CACHED
+
+#16 [deployer 6/9] COPY contracts ./contracts
+#16 CACHED
+
+#10 [ml internal] load build context
+#10 ...
+
+#17 [chain 7/9] COPY scripts ./scripts
+#17 DONE 0.1s
+
+#10 [ml internal] load build context
+#10 ...
+
+#18 [deployer 8/9] COPY offchain/store.js ./offchain/store.js
+#18 DONE 0.1s
+
+#10 [ml internal] load build context
+#10 transferring context: 68.96MB 2.7s done
+#10 transferring context: 68.96MB 2.7s done
+#10 DONE 2.7s
+
+#19 [oracle  2/12] WORKDIR /app
+#19 CACHED
+
+#20 [oracle  4/12] RUN pip install --no-cache-dir -r requirements-service.txt
+#20 CACHED
+
+#21 [oracle  3/12] COPY requirements-service.txt .
+#21 CACHED
+
+#22 [oracle  5/12] COPY common ./common
+#22 CACHED
+
+#23 [ml  6/12] COPY api ./api
+#23 CACHED
+
+#24 [ml  7/12] COPY oracle ./oracle
+#24 DONE 0.1s
+
+#25 [chain 9/9] RUN npx hardhat compile
+#25 1.414 Downloading compiler 0.8.28
+#25 ...
+
+#24 [oracle  7/12] COPY oracle ./oracle
+#24 DONE 0.1s
+
+#26 [api  8/12] COPY ml/__init__.py ml/text.py ml/config.py ./ml/
+#26 DONE 0.1s
+
+#27 [oracle  9/12] COPY ml/service ./ml/service
+#27 DONE 0.0s
+
+#27 [api  9/12] COPY ml/service ./ml/service
+#27 DONE 0.0s
+
+#28 [api 10/12] COPY ml/artifacts/serve ./ml/artifacts/serve
+#28 DONE 0.2s
+
+#25 [chain 9/9] RUN npx hardhat compile
+#25 ...
+
+#28 [oracle 10/12] COPY ml/artifacts/serve ./ml/artifacts/serve
+#28 DONE 0.2s
+
+#29 [ml 11/12] COPY frontend ./frontend
+#29 DONE 0.0s
+
+#30 [api 12/12] COPY contracts/artifacts/contracts ./contracts/artifacts/contracts
+#30 DONE 0.1s
+
+#30 [oracle 12/12] COPY contracts/artifacts/contracts ./contracts/artifacts/contracts
+#30 DONE 0.1s
+
+#31 [ml] exporting to image
+#31 exporting layers
+#31 ...
+
+#25 [chain 9/9] RUN npx hardhat compile
+#25 3.593 Compiled 29 Solidity files successfully (evm target: cancun).
+#25 DONE 3.7s
+
+#25 [deployer 9/9] RUN npx hardhat compile
+#25 DONE 3.7s
+
+#32 [chain] exporting to image
+#32 exporting layers 0.8s done
+#32 exporting manifest sha256:20bf8d415943dcb989de058fbbdec6ee00c0296f0e6a47e881b7baffec510805 0.0s done
+#32 exporting config sha256:908dba6273d8510913c4fb002cc82c6f7ff17cb9d1215624a8aace0296f94456 0.0s done
+#32 exporting attestation manifest sha256:06792a1e42da828140e24bacd93f1792c31335d222c1271e92228438b7c94b62
+#32 exporting attestation manifest sha256:06792a1e42da828140e24bacd93f1792c31335d222c1271e92228438b7c94b62 0.0s done
+#32 exporting manifest list sha256:cfed2357bd58cdf2d2dd33ad7a348104d6711fcda0d48e295b8329d161826d3c 0.0s done
+#32 naming to docker.io/library/lab-chain:latest done
+#32 unpacking to docker.io/library/lab-chain:latest
+#32 unpacking to docker.io/library/lab-chain:latest 0.2s done
+#32 DONE 1.2s
+
+#33 [deployer] exporting to image
+#33 exporting layers 0.8s done
+#33 exporting manifest sha256:e31a2cbb4b30930ea9ce1ca273094b4e87f287191c8ecc2859920385dafbf8ee 0.0s done
+#33 exporting config sha256:addb7030156eed561ca93f3672e8f29efcc471aec07b4b9ddddac33de8f36b53 0.0s done
+#33 exporting attestation manifest sha256:bc71b42c029f45ee42254c7305a2c1d99e93d1e4d0be9456ce4dc555ebd5830a 0.0s done
+#33 exporting manifest list sha256:036b70eedcb4f88760a143fa89940db2be3eb69e9fd25fc9218816eec34f3695 0.0s done
+#33 naming to docker.io/library/lab-deployer:latest done
+#33 unpacking to docker.io/library/lab-deployer:latest 0.2s done
+#33 DONE 1.2s
+
+#34 [api] exporting to image
+#34 ...
+
+#35 [deployer] resolving provenance for metadata file
+#35 DONE 0.0s
+
+#36 [chain] resolving provenance for metadata file
+#36 DONE 0.0s
+
+#37 [oracle] exporting to image
+#37 exporting layers 3.1s done
+#37 exporting manifest sha256:b72ed0a0a5c40e27c88b1b97d3531c95a89d20447dc57e2acc3b1aec52aa9f89 0.0s done
+#37 exporting config sha256:e218fd1182f2f61a03f56e6a47b0f8d907ed4d32bbde1ae5728ac06a68d95fc7 0.0s done
+#37 exporting attestation manifest sha256:ca46a815d1ba6559009c243cfbf7dbf598bbc6e2ffe43391405220a2a1c414c2
+#37 exporting attestation manifest sha256:ca46a815d1ba6559009c243cfbf7dbf598bbc6e2ffe43391405220a2a1c414c2 0.0s done
+#37 exporting manifest list sha256:4d9a6151e174259605a8a77a538bc7ee3ac3063e5b72286d2f683ae9fdb18d69 0.0s done
+#37 naming to docker.io/library/lab-oracle:latest 0.0s done
+#37 unpacking to docker.io/library/lab-oracle:latest
+#37 unpacking to docker.io/library/lab-oracle:latest 0.5s done
+#37 DONE 3.9s
+
+#31 [ml] exporting to image
+#31 exporting layers 3.1s done
+#31 exporting manifest sha256:0df6a87e1b5914246c43381beaf002a7a14b128a2ba47e27c28f4ee5ee2d0861 0.0s done
+#31 exporting config sha256:28b5e688494dc7d558fec4f1ff19d3f045848f47647ac9020725e3b7a80d94ba 0.0s done
+#31 exporting attestation manifest sha256:d7a78314d62e49e2e4a71b0207ec6de19338b934a6d56617cb86f462c5ecf89b 0.0s done
+#31 exporting manifest list sha256:9fc0eebe837020b3e07c30c9b5fc4a732515fbb730aeca119139d3200d454153 0.0s done
+#31 naming to docker.io/library/lab-ml:latest done
+#31 unpacking to docker.io/library/lab-ml:latest 0.5s done
+#31 DONE 3.9s
+
+#34 [api] exporting to image
+#34 exporting layers 3.1s done
+#34 exporting manifest sha256:b1663c5a10a2be11a674dbb7cd371c862cf9a2c8a1850a6cd98551f787e7220e 0.0s done
+#34 exporting config sha256:7ec0194f54fa154bd50b53b30aeb3ef8274aa10cdf8d24d027b841380cfcda0e 0.0s done
+#34 exporting attestation manifest sha256:dbd7f5bc01a9a39b464a941572cacfa3506f253f8ed79c31ee8f9f8acacb66eb 0.0s done
+#34 exporting manifest list sha256:14279b3748167adbfc2b1b963df77cb2f7b7d1ec9fa35a2d74ebe19dd0635524 0.0s done
+#34 naming to docker.io/library/lab-api:latest done
+#34 unpacking to docker.io/library/lab-api:latest 0.5s done
+#34 DONE 3.9s
+
+#38 [oracle] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#39 [ml] resolving provenance for metadata file
+#39 DONE 0.1s
+
+#40 [api] resolving provenance for metadata file
+#40 DONE 0.0s
+ Image lab-chain Built 
+ Image lab-deployer Built 
+ Image lab-ml Built 
+ Image lab-api Built 
+ Image lab-oracle Built 
+ Volume lab_pgdata Creating 
+ Volume lab_deployments Creating 
+ Volume lab_deployments Creating 
+ Network lab_default Creating 
+ Volume lab_pgdata Creating 
+ Network lab_default Creating 
+ Volume lab_pgdata Created 
+ Volume lab_pgdata Created 
+ Volume lab_deployments Created 
+ Volume lab_deployments Created 
+ Network lab_default Created 
+ Network lab_default Created 
+ Container lab-db-1 Creating 
+ Container lab-chain-1 Creating 
+ Container lab-ml-1 Creating 
+ Container lab-db-1 Created 
+ Container lab-ml-1 Created 
+ Container lab-chain-1 Created 
+ Container lab-deployer-1 Creating 
+ Container lab-deployer-1 Created 
+ Container lab-api-1 Creating 
+ Container lab-api-1 Created 
+ Container lab-oracle-1 Creating 
+ Container lab-oracle-1 Created 
+ Container lab-chain-1 Starting 
+ Container lab-db-1 Starting 
+ Container lab-ml-1 Starting 
+ Container lab-chain-1 Started 
+ Container lab-chain-1 Waiting 
+ Container lab-db-1 Started 
+ Container lab-ml-1 Started 
+ Container lab-chain-1 Healthy 
+ Container lab-deployer-1 Starting 
+ Container lab-deployer-1 Started 
+ Container lab-deployer-1 Waiting 
+ Container lab-ml-1 Waiting 
+ Container lab-db-1 Waiting 
+ Container lab-db-1 Healthy 
+ Container lab-ml-1 Healthy 
+ Container lab-deployer-1 Exited 
+ Container lab-api-1 Starting 
+ Container lab-api-1 Started 
+ Container lab-oracle-1 Starting 
+ Container lab-oracle-1 Started 

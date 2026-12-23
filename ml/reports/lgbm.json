@@ -1,0 +1,367 @@
+{
+  "name": "LightGBM",
+  "best_params": {
+    "num_leaves": 156,
+    "min_child_samples": 5,
+    "colsample_bytree": 0.5831729514984016,
+    "reg_lambda": 0.07958528878666696
+  },
+  "grid": [
+    {
+      "num_leaves": 42,
+      "min_child_samples": 86,
+      "colsample_bytree": 0.6123957592679836,
+      "reg_lambda": 0.24810409748678125,
+      "val_pr_auc": 0.8303668836254459,
+      "best_iter": 177
+    },
+    {
+      "num_leaves": 23,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.14065852851773963,
+      "reg_lambda": 2.9154431891537547,
+      "val_pr_auc": 0.39627559282636593,
+      "best_iter": 2
+    },
+    {
+      "num_leaves": 81,
+      "min_child_samples": 41,
+      "colsample_bytree": 0.11440914600706172,
+      "reg_lambda": 7.579479953348009,
+      "val_pr_auc": 0.8432595946862139,
+      "best_iter": 496
+    },
+    {
+      "num_leaves": 158,
+      "min_child_samples": 9,
+      "colsample_bytree": 0.22727747704497045,
+      "reg_lambda": 0.00541524411940254,
+      "val_pr_auc": 0.8581514298840546,
+      "best_iter": 199
+    },
+    {
+      "num_leaves": 35,
+      "min_child_samples": 23,
+      "colsample_bytree": 0.4023615130494811,
+      "reg_lambda": 0.014618962793704957,
+      "val_pr_auc": 0.8574368646562485,
+      "best_iter": 301
+    },
+    {
+      "num_leaves": 84,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.3045012539746528,
+      "reg_lambda": 0.029204338471814112,
+      "val_pr_auc": 0.8601938391685158,
+      "best_iter": 227
+    },
+    {
+      "num_leaves": 54,
+      "min_child_samples": 52,
+      "colsample_bytree": 0.23977164751085184,
+      "reg_lambda": 0.11400863701127326,
+      "val_pr_auc": 0.8443076366613944,
+      "best_iter": 187
+    },
+    {
+      "num_leaves": 79,
+      "min_child_samples": 5,
+      "colsample_bytree": 0.5252813963310069,
+      "reg_lambda": 0.004809461967501573,
+      "val_pr_auc": 0.8604846941067772,
+      "best_iter": 186
+    },
+    {
+      "num_leaves": 17,
+      "min_child_samples": 86,
+      "colsample_bytree": 0.7759424231521916,
+      "reg_lambda": 1.7123375973163988,
+      "val_pr_auc": 0.827085981966706,
+      "best_iter": 355
+    },
+    {
+      "num_leaves": 35,
+      "min_child_samples": 6,
+      "colsample_bytree": 0.5789631185585099,
+      "reg_lambda": 0.057624872164786026,
+      "val_pr_auc": 0.8605649508399843,
+      "best_iter": 289
+    },
+    {
+      "num_leaves": 18,
+      "min_child_samples": 13,
+      "colsample_bytree": 0.6603333483595737,
+      "reg_lambda": 0.9799756282117627,
+      "val_pr_auc": 0.8576835240064953,
+      "best_iter": 448
+    },
+    {
+      "num_leaves": 42,
+      "min_child_samples": 6,
+      "colsample_bytree": 0.6651378492707025,
+      "reg_lambda": 0.0011430735987168765,
+      "val_pr_auc": 0.859681181938608,
+      "best_iter": 200
+    },
+    {
+      "num_leaves": 156,
+      "min_child_samples": 5,
+      "colsample_bytree": 0.5831729514984016,
+      "reg_lambda": 0.07958528878666696,
+      "val_pr_auc": 0.8609071412827239,
+      "best_iter": 177
+    },
+    {
+      "num_leaves": 192,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.7224774821257633,
+      "reg_lambda": 0.16101280030617346,
+      "val_pr_auc": 0.859330231475073,
+      "best_iter": 138
+    },
+    {
+      "num_leaves": 98,
+      "min_child_samples": 13,
+      "colsample_bytree": 0.6015105784018545,
+      "reg_lambda": 0.059756574414440364,
+      "val_pr_auc": 0.8607594873113569,
+      "best_iter": 184
+    }
+  ],
+  "iterations": [
+    332,
+    111,
+    125,
+    239,
+    109,
+    125
+  ],
+  "importance": [
+    {
+      "feature": "kill",
+      "gain": 149345341.97571653
+    },
+    {
+      "feature": "in the",
+      "gain": 10920876.35932082
+    },
+    {
+      "feature": "len_words",
+      "gain": 3292093.665398745
+    },
+    {
+      "feature": "the",
+      "gain": 3234276.891410242
+    },
+    {
+      "feature": "is",
+      "gain": 2472884.5726135382
+    },
+    {
+      "feature": "you",
+      "gain": 2359416.2896080073
+    },
+    {
+      "feature": "ass",
+      "gain": 1483222.5393791832
+    },
+    {
+      "feature": "die",
+      "gain": 1211218.590825216
+    },
+    {
+      "feature": "n_excl",
+      "gain": 1139299.1832941193
+    },
+    {
+      "feature": "punct_ratio",
+      "gain": 963132.9004752634
+    },
+    {
+      "feature": "upper_ratio",
+      "gain": 935336.5536871892
+    },
+    {
+      "feature": "death",
+      "gain": 829126.2344463505
+    },
+    {
+      "feature": "len_chars",
+      "gain": 815434.4263585092
+    },
+    {
+      "feature": "and",
+      "gain": 727562.4852426734
+    },
+    {
+      "feature": "have",
+      "gain": 637894.2369604707
+    },
+    {
+      "feature": "gay",
+      "gain": 603048.7526935264
+    },
+    {
+      "feature": "to",
+      "gain": 575244.6803116202
+    },
+    {
+      "feature": "fuck",
+      "gain": 521408.7806411451
+    },
+    {
+      "feature": "of",
+      "gain": 499620.15404189145
+    },
+    {
+      "feature": "that",
+      "gain": 436358.3089010194
+    },
+    {
+      "feature": "fucking",
+      "gain": 380405.23001822084
+    },
+    {
+      "feature": "from",
+      "gain": 366504.466107063
+    },
+    {
+      "feature": "your",
+      "gain": 323418.8767204927
+    },
+    {
+      "feature": "nigger",
+      "gain": 313728.7896319628
+    },
+    {
+      "feature": "what",
+      "gain": 298421.7003001347
+    }
+  ],
+  "engineered_importance": {
+    "len_chars": 815434.4263585092,
+    "len_words": 3292093.665398745,
+    "upper_ratio": 935336.5536871892,
+    "n_excl": 1139299.1832941193,
+    "n_quest": 40291.63573992252,
+    "has_ip": 0.0,
+    "has_url": 0.0,
+    "has_repeat": 0.0,
+    "punct_ratio": 963132.9004752634
+  },
+  "test": {
+    "toxic": {
+      "roc_auc": 0.9578592481625806,
+      "pr_auc": 0.7630096322549372,
+      "f1": 0.6470028544243578,
+      "precision": 0.5271317829457365,
+      "recall": 0.8374384236453202,
+      "fpr": 0.07903192371475953,
+      "threshold": 0.5783901167601927
+    },
+    "severe_toxic": {
+      "roc_auc": 0.9450292794200377,
+      "pr_auc": 0.21473661111114628,
+      "f1": 0.2390829694323144,
+      "precision": 0.14948805460750852,
+      "recall": 0.5967302452316077,
+      "fpr": 0.019587807140274482,
+      "threshold": 0.13325554927941932
+    },
+    "obscene": {
+      "roc_auc": 0.9694687607728006,
+      "pr_auc": 0.752585886080691,
+      "f1": 0.6678512200900261,
+      "precision": 0.5933487686802779,
+      "recall": 0.7637496613383907,
+      "fpr": 0.03204670990429114,
+      "threshold": 0.7244328477087251
+    },
+    "threat": {
+      "roc_auc": 0.9158417898336486,
+      "pr_auc": 0.1823616124438548,
+      "f1": 0.34553440702781846,
+      "precision": 0.25,
+      "recall": 0.5592417061611374,
+      "fpr": 0.005551460786927407,
+      "threshold": 9.221544554212602e-14
+    },
+    "insult": {
+      "roc_auc": 0.9615135351926226,
+      "pr_auc": 0.6943586704510977,
+      "f1": 0.6299279355659178,
+      "precision": 0.6106849315068493,
+      "recall": 0.6504231105923548,
+      "fpr": 0.023467820514937822,
+      "threshold": 0.8151813099814077
+    },
+    "identity_hate": {
+      "roc_auc": 0.9228883167450291,
+      "pr_auc": 0.3394870610688326,
+      "f1": 0.4,
+      "precision": 0.35181236673773986,
+      "recall": 0.46348314606741575,
+      "fpr": 0.009610217178263205,
+      "threshold": 0.290217592847576
+    },
+    "any": {
+      "roc_auc": 0.9560856512979475,
+      "pr_auc": 0.6882810566179511,
+      "f1": 0.6474296799224054,
+      "precision": 0.520823173705257,
+      "recall": 0.8553580009610764,
+      "fpr": 0.08509569585173637,
+      "threshold": 0.6092916791736136
+    },
+    "macro_roc_auc": 0.9454334883544532,
+    "macro_pr_auc": 0.4910899122350933
+  },
+  "ci": {
+    "pr_auc": [
+      0.6765854453367521,
+      0.7004271005802194
+    ],
+    "f1": [
+      0.6393812542820699,
+      0.6556820966176837
+    ],
+    "macro_roc_auc": [
+      0.9401002099754873,
+      0.9501375773722297
+    ]
+  },
+  "train_time_s": 25198.5040807724,
+  "rare_rule": {
+    "positive_rate_below": 0.02,
+    "min_iterations": 20,
+    "stop_metric": "binary_logloss",
+    "min_child_samples": 50
+  },
+  "refit": [
+    {
+      "label": "severe_toxic",
+      "old_iterations": 85,
+      "new_iterations": 111,
+      "old_test_pr_auc": 0.15682383051651297,
+      "old_test_roc_auc": 0.9136607822829128
+    },
+    {
+      "label": "threat",
+      "old_iterations": 2,
+      "new_iterations": 239,
+      "old_test_pr_auc": 0.11361362721298358,
+      "old_test_roc_auc": 0.5369900802217077
+    },
+    {
+      "label": "identity_hate",
+      "old_iterations": 150,
+      "new_iterations": 125,
+      "old_test_pr_auc": 0.284686576290086,
+      "old_test_roc_auc": 0.9135719698032597
+    }
+  ],
+  "refit_time_s": 745.0582892894745,
+  "first_train_time_s": 24453.445791482925,
+  "predict_ms": 0.24333371796796238,
+  "size_mb": 11.435979843139648
+}

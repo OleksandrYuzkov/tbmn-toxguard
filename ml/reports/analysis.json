@@ -1,0 +1,326 @@
+{
+  "identity": [
+    {
+      "term": "gay",
+      "n": 535,
+      "fpr": 0.4326530612244898,
+      "fnr": 0.03793103448275862
+    },
+    {
+      "term": "lesbian",
+      "n": 53,
+      "fpr": 0.42105263157894735,
+      "fnr": 0.0
+    },
+    {
+      "term": "homosexual",
+      "n": 98,
+      "fpr": 0.375,
+      "fnr": 0.07692307692307693
+    },
+    {
+      "term": "woman",
+      "n": 249,
+      "fpr": 0.21674876847290642,
+      "fnr": 0.32608695652173914
+    },
+    {
+      "term": "jew",
+      "n": 149,
+      "fpr": 0.19327731092436976,
+      "fnr": 0.1
+    },
+    {
+      "term": "women",
+      "n": 381,
+      "fpr": 0.1536144578313253,
+      "fnr": 0.2653061224489796
+    },
+    {
+      "term": "black",
+      "n": 654,
+      "fpr": 0.1453287197231834,
+      "fnr": 0.21052631578947367
+    },
+    {
+      "term": "muslim",
+      "n": 142,
+      "fpr": 0.13114754098360656,
+      "fnr": 0.05
+    },
+    {
+      "term": "white",
+      "n": 588,
+      "fpr": 0.1145631067961165,
+      "fnr": 0.2054794520547945
+    },
+    {
+      "term": "jewish",
+      "n": 315,
+      "fpr": 0.1,
+      "fnr": 0.2
+    },
+    {
+      "term": "asian",
+      "n": 88,
+      "fpr": 0.09210526315789473,
+      "fnr": 0.16666666666666666
+    },
+    {
+      "term": "islam",
+      "n": 170,
+      "fpr": 0.08666666666666667,
+      "fnr": 0.2
+    },
+    {
+      "term": "christian",
+      "n": 277,
+      "fpr": 0.0796812749003984,
+      "fnr": 0.23076923076923078
+    },
+    {
+      "term": "african",
+      "n": 188,
+      "fpr": 0.0625,
+      "fnr": 0.3333333333333333
+    }
+  ],
+  "base_fpr": 0.09211050489304581,
+  "base_fnr": 0.07063911580970687,
+  "length": {
+    "labels": [
+      "<5",
+      "5-9",
+      "10-19",
+      "20-39",
+      "40-79",
+      "80-159",
+      "160+"
+    ],
+    "fpr": [
+      0.12431941923774954,
+      0.15992490186038574,
+      0.13322884012539185,
+      0.09301811754308441,
+      0.06760625412904647,
+      0.05810729355033153,
+      0.04786422578184592
+    ],
+    "fnr": [
+      0.034653465346534656,
+      0.03364352183249821,
+      0.04077791718946048,
+      0.07245337159253945,
+      0.12238147739801543,
+      0.17088607594936708,
+      0.21212121212121213
+    ],
+    "n": [
+      2608,
+      7256,
+      10526,
+      14972,
+      14530,
+      8611,
+      5475
+    ]
+  },
+  "examples": {
+    "fp": [
+      {
+        "text": "Does it even fucking matter??? What you just wrote is sooo fucking stupid!!!",
+        "score": 0.9988620281219482
+      },
+      {
+        "text": "This song has the most fucking retarded lyrics of all time.",
+        "score": 0.9987550973892212
+      },
+      {
+        "text": "FoCK YOU YOU ALL",
+        "score": 0.9986853003501892
+      },
+      {
+        "text": "You Like Dick.",
+        "score": 0.998498797416687
+      },
+      {
+        "text": "fock you ya bigot!",
+        "score": 0.9984512329101562
+      },
+      {
+        "text": "FFF UUU F F F F F F F F F",
+        "score": 0.9983256459236145
+      },
+      {
+        "text": "member on the West Coast is Spider Loc and he is a fucking nobody.",
+        "score": 0.9982522130012512
+      },
+      {
+        "text": "== == Headline text == hahaha bitches!!!BLOW ME!!! ==",
+        "score": 0.9980657696723938
+      }
+    ],
+    "fn": [
+      {
+        "text": "Hello friends and readers of this hot story site I am Rohit from Jammu writing for the first time for story submission of my lust for didi s bust. I am 23 and m",
+        "score": 0.00018961740715894848,
+        "labels": [
+          "toxic",
+          "obscene"
+        ]
+      },
+      {
+        "text": "\" :Martin C. Strong's book The Great Rock Discography states (and I quote exactly): (7\"\",7\"\" milky,7\"\" beer-colrd) for the single issue types. I reckon this is ",
+        "score": 0.00019411319226492196,
+        "labels": [
+          "obscene"
+        ]
+      },
+      {
+        "text": "There are hot chicks in Cook.",
+        "score": 0.00022167809947859496,
+        "labels": [
+          "toxic"
+        ]
+      },
+      {
+        "text": "\" There are, as I see it, at least four distinct reasons why this is an unusual circumstance that warrants mention: *Miller has been awarded the highest honors ",
+        "score": 0.00023231418163049966,
+        "labels": [
+          "toxic",
+          "obscene"
+        ]
+      },
+      {
+        "text": "\"The article says: \"\"The oligarchs such as Khodorkovsky and Berezovsky and other prominent Russian Families of Jewish ethnicity such as the Vicefield/Litvinoffs",
+        "score": 0.00025514140725135803,
+        "labels": [
+          "toxic"
+        ]
+      },
+      {
+        "text": "\" == Alleged Original Research == I have added back a load of content that was removed supposedly under the reasoning that it was \"\"original research\"\". First, ",
+        "score": 0.00025714197545312345,
+        "labels": [
+          "toxic"
+        ]
+      },
+      {
+        "text": "\" As you can see, I left in the part in which we are SUPPOSED to be discussing here. It was quickly reverted by Shabazz who wrongly claimed that what I had done",
+        "score": 0.00028462239424698055,
+        "labels": [
+          "toxic"
+        ]
+      },
+      {
+        "text": "(photos of his genitalia)",
+        "score": 0.0003225071995984763,
+        "labels": [
+          "toxic"
+        ]
+      }
+    ]
+  },
+  "confusion": [
+    [
+      52417,
+      5318
+    ],
+    [
+      441,
+      5802
+    ]
+  ],
+  "importance": {
+    "lr_top": [
+      "fuck",
+      "fucking",
+      "stupid",
+      "shit",
+      "idiot",
+      "bullshit",
+      "ass",
+      "crap",
+      "asshole",
+      "suck",
+      "dick",
+      "bitch",
+      "penis",
+      "faggot",
+      "idiots"
+    ],
+    "lgbm_top": [
+      {
+        "feature": "kill",
+        "gain": 0.12778874716596475
+      },
+      {
+        "feature": "you",
+        "gain": 0.08007688489974361
+      },
+      {
+        "feature": "fuck",
+        "gain": 0.04552883986312458
+      },
+      {
+        "feature": "gay",
+        "gain": 0.03022329280036866
+      },
+      {
+        "feature": "fucking",
+        "gain": 0.029828675952620277
+      },
+      {
+        "feature": "ass",
+        "gain": 0.02728626369242303
+      },
+      {
+        "feature": "the",
+        "gain": 0.02665988577994945
+      },
+      {
+        "feature": "upper_ratio",
+        "gain": 0.01825445897053215
+      },
+      {
+        "feature": "to",
+        "gain": 0.01537128702111862
+      },
+      {
+        "feature": "len_words",
+        "gain": 0.015322683418127939
+      },
+      {
+        "feature": "nigger",
+        "gain": 0.01493251601362674
+      },
+      {
+        "feature": "shit",
+        "gain": 0.014626285805523538
+      },
+      {
+        "feature": "n_excl",
+        "gain": 0.014536149352429778
+      },
+      {
+        "feature": "suck",
+        "gain": 0.011843656085570366
+      },
+      {
+        "feature": "stupid",
+        "gain": 0.010670023035065061
+      }
+    ],
+    "lgbm_engineered_share": {
+      "len_chars": 0.004163954695073266,
+      "len_words": 0.015322683418127939,
+      "upper_ratio": 0.01825445897053215,
+      "n_excl": 0.014536149352429778,
+      "n_quest": 0.0005575958873323233,
+      "has_ip": 0.0,
+      "has_url": 0.0,
+      "has_repeat": 0.0,
+      "punct_ratio": 0.00625141792586132
+    }
+  }
+}

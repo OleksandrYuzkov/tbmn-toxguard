@@ -1,0 +1,8 @@
+lr {'success_rate': 0.8033333333333333, 'mean_edits': 1.6265560165975104, 'mean_queries': 64.00333333333333, 'time_s': 3.673651933670044}
+bert_v1 {'success_rate': 0.6233333333333333, 'mean_edits': 1.5775401069518717, 'mean_queries': 70.62333333333333, 'time_s': 46.103986740112305}
+bert_v2 {'success_rate': 0.6166666666666667, 'mean_edits': 1.508108108108108, 'mean_queries': 69.28, 'time_s': 44.161065340042114}
+defense lr {'lr': {'caught_raw': 0.19666666666666666, 'caught_normalized': 0.94}, 'bert_v1': {'caught_raw': 0.6766666666666666, 'caught_normalized': 0.9866666666666667}, 'bert_v2': {'caught_raw': 0.65, 'caught_normalized': 0.96}}
+defense bert_v1 {'lr': {'caught_raw': 0.4, 'caught_normalized': 0.9633333333333334}, 'bert_v1': {'caught_raw': 0.37666666666666665, 'caught_normalized': 0.9933333333333333}, 'bert_v2': {'caught_raw': 0.43666666666666665, 'caught_normalized': 0.9733333333333334}}
+clean lr {'plain': {'pr_auc': 0.7632863555886589, 'recall': 0.8186475409836066, 'fpr': 0.07225177304964539}, 'normalized': {'pr_auc': 0.7501911236599901, 'recall': 0.8032786885245902, 'fpr': 0.07147606382978723}}
+clean bert_v1 {'plain': {'pr_auc': 0.8135146463093932, 'recall': 0.9293032786885246, 'fpr': 0.09009308510638298}, 'normalized': {'pr_auc': 0.8113633272768933, 'recall': 0.9211065573770492, 'fpr': 0.08643617021276596}}
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\adversarial.json

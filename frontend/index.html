@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ToxGuard</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">ToxGuard</div>
+  <nav id="nav"></nav>
+  <div class="wallet">
+    <span id="net" class="badge">мережа ?</span>
+    <select id="devAccount" hidden></select>
+    <button id="connect">Підключити MetaMask</button>
+    <span id="me" class="mono"></span>
+    <span id="roles"></span>
+  </div>
+</header>
+<div id="banner" hidden></div>
+<main id="view"><p class="muted">Завантаження...</p></main>
+<div id="toasts"></div>
+<script src="/static/vendor/ethers.umd.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

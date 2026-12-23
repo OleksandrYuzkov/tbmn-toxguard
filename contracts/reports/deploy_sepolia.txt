@@ -1,0 +1,27 @@
+мережа sepolia, деплоєр 0xd64d8a0aB9F8f554605000ee3710543d8B74b034, оракул 0xd64d8a0aB9F8f554605000ee3710543d8B74b034
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployer": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034",
+  "oracle": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034",
+  "PostRegistry": "0x08A86882318626216419db2e9c767a3835640CcD",
+  "ModerationEngine": "0xDB654dC22C6F0B9F1677334422dd85152a687F5F",
+  "AppealCourt": "0x1705f2266cF669A02b474A4682A6cB7866a4AAaf",
+  "stubModelId": "0xbc6f0a437e945138fbbc235e3b42a324e7639dc5374f9847ce092d47ede809dc",
+  "params": {
+    "appealStake": "1000000000000000",
+    "jurorBond": "2000000000000000",
+    "commitPeriod": "300",
+    "revealPeriod": "300",
+    "maxJurors": "5",
+    "quorum": "3",
+    "minReputation": "0"
+  },
+  "startBlock": 12392538,
+  "deployedAt": "2026-12-22T22:54:47.106Z",
+  "deployTx": {
+    "PostRegistry": "0x36f6b55aff8cfb88e7ad94db7451acfee16d06830e6528eba4178bedf230c5f8",
+    "ModerationEngine": "0xe273fe5effa9d025dff991ea45b90ef057688ba79553fa29abb1c8add18f98a5",
+    "AppealCourt": "0x13447c45595c6c86774c9db22531b2a16801fda51b5a40ee1b4fb73ed4acaf92"
+  }
+}

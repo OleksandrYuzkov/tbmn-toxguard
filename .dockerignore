@@ -1,0 +1,17 @@
+**/node_modules
+**/__pycache__
+data
+notebooks
+reports
+docs
+contracts/cache
+contracts/coverage
+contracts/deployments
+contracts/offchain/store
+ml/artifacts/bert
+ml/artifacts/*.npy
+ml/artifacts/*.joblib
+ml/artifacts/model_fp32.onnx
+ml/reports
+tests
+.env

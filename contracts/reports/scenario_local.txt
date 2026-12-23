@@ -1,0 +1,20 @@
+createPost                         gas  105708  0x8e9ac4a24fa131bd22255b03aeb728133bda25e5c64a01e372869d438862584d
+допис 7: Pending, у сховищі b057709b-7ce4-4606-91c0-b96d738fc57c
+перевірка цілісності в контракті: true
+допис 7: score 9900 bps, мітки 010001, tx 0xf4c3b6c19a6daebb28c24b2f0cb357d238ee3e275463e58dfd3902b09f1f61ef
+допис 7: Hidden
+openAppeal                         gas  156911  0xfa925176e426f24f43aaa81268cc33e4c134baf2f01b9d7b2f513ccb49137251
+апеляція 1, допис 7: UnderAppeal
+commitVote (присяжний 1)           gas  100762  0x18fdfc5f8b8ad3195731339c6715756e6cbf6542ad68c1674bde1af4b30d5a68
+commitVote (присяжний 2)           gas   83650  0x63d352fd6d2849740e49d93a67d65ea23f1a30cbf6167bfc72bca70aa23b45ff
+commitVote (присяжний 3)           gas   83662  0xafca0bc2b52dcb929985f43542461065056a2d37808e794516418716c1184ee9
+revealVote (присяжний 1: за автора) gas   55255  0xbeedde61f969ab1bcdd156028a5073473c84fb443d748bc9468f088418470bed
+revealVote (присяжний 2: за автора) gas   55255  0x69b288e0a01d625ffe6a93b0ee7ccee80e8e359947321c5c65fff8895ed0519d
+revealVote (присяжний 3: проти)    gas   55221  0xaffeacacd4e96d36d72787a7eeba559ff5d95a964b8c708bf8cbdbbb8d141097
+resolve                            gas  204510  0x38a169f5276fbee91bbd846494073a3f242a9e83c2b322fa052f28f3d622c2ae
+допис 7: Restored, рішення моделі overturned=true
+репутація автора: 1, до виведення: 0.01 ETH
+withdraw (автор)                   gas   32417  0xec18b22c305fd4b35f6e40cd76d62ea85470c8fd60c743c4c1f3b98db75ce91f
+статистика моделі: рішень 7, приховано 3, скасовано 1
+газ головного сценарію без реєстрації присяжних: 1056773
+деталі: 0xec18b22c305fd4b35f6e40cd76d62ea85470c8fd60c743c4c1f3b98db75ce91f

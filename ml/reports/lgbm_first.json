@@ -1,0 +1,336 @@
+{
+  "name": "LightGBM",
+  "best_params": {
+    "num_leaves": 156,
+    "min_child_samples": 5,
+    "colsample_bytree": 0.5831729514984016,
+    "reg_lambda": 0.07958528878666696
+  },
+  "grid": [
+    {
+      "num_leaves": 42,
+      "min_child_samples": 86,
+      "colsample_bytree": 0.6123957592679836,
+      "reg_lambda": 0.24810409748678125,
+      "val_pr_auc": 0.8303668836254459,
+      "best_iter": 177
+    },
+    {
+      "num_leaves": 23,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.14065852851773963,
+      "reg_lambda": 2.9154431891537547,
+      "val_pr_auc": 0.39627559282636593,
+      "best_iter": 2
+    },
+    {
+      "num_leaves": 81,
+      "min_child_samples": 41,
+      "colsample_bytree": 0.11440914600706172,
+      "reg_lambda": 7.579479953348009,
+      "val_pr_auc": 0.8432595946862139,
+      "best_iter": 496
+    },
+    {
+      "num_leaves": 158,
+      "min_child_samples": 9,
+      "colsample_bytree": 0.22727747704497045,
+      "reg_lambda": 0.00541524411940254,
+      "val_pr_auc": 0.8581514298840546,
+      "best_iter": 199
+    },
+    {
+      "num_leaves": 35,
+      "min_child_samples": 23,
+      "colsample_bytree": 0.4023615130494811,
+      "reg_lambda": 0.014618962793704957,
+      "val_pr_auc": 0.8574368646562485,
+      "best_iter": 301
+    },
+    {
+      "num_leaves": 84,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.3045012539746528,
+      "reg_lambda": 0.029204338471814112,
+      "val_pr_auc": 0.8601938391685158,
+      "best_iter": 227
+    },
+    {
+      "num_leaves": 54,
+      "min_child_samples": 52,
+      "colsample_bytree": 0.23977164751085184,
+      "reg_lambda": 0.11400863701127326,
+      "val_pr_auc": 0.8443076366613944,
+      "best_iter": 187
+    },
+    {
+      "num_leaves": 79,
+      "min_child_samples": 5,
+      "colsample_bytree": 0.5252813963310069,
+      "reg_lambda": 0.004809461967501573,
+      "val_pr_auc": 0.8604846941067772,
+      "best_iter": 186
+    },
+    {
+      "num_leaves": 17,
+      "min_child_samples": 86,
+      "colsample_bytree": 0.7759424231521916,
+      "reg_lambda": 1.7123375973163988,
+      "val_pr_auc": 0.827085981966706,
+      "best_iter": 355
+    },
+    {
+      "num_leaves": 35,
+      "min_child_samples": 6,
+      "colsample_bytree": 0.5789631185585099,
+      "reg_lambda": 0.057624872164786026,
+      "val_pr_auc": 0.8605649508399843,
+      "best_iter": 289
+    },
+    {
+      "num_leaves": 18,
+      "min_child_samples": 13,
+      "colsample_bytree": 0.6603333483595737,
+      "reg_lambda": 0.9799756282117627,
+      "val_pr_auc": 0.8576835240064953,
+      "best_iter": 448
+    },
+    {
+      "num_leaves": 42,
+      "min_child_samples": 6,
+      "colsample_bytree": 0.6651378492707025,
+      "reg_lambda": 0.0011430735987168765,
+      "val_pr_auc": 0.859681181938608,
+      "best_iter": 200
+    },
+    {
+      "num_leaves": 156,
+      "min_child_samples": 5,
+      "colsample_bytree": 0.5831729514984016,
+      "reg_lambda": 0.07958528878666696,
+      "val_pr_auc": 0.8609071412827239,
+      "best_iter": 177
+    },
+    {
+      "num_leaves": 192,
+      "min_child_samples": 7,
+      "colsample_bytree": 0.7224774821257633,
+      "reg_lambda": 0.16101280030617346,
+      "val_pr_auc": 0.859330231475073,
+      "best_iter": 138
+    },
+    {
+      "num_leaves": 98,
+      "min_child_samples": 13,
+      "colsample_bytree": 0.6015105784018545,
+      "reg_lambda": 0.059756574414440364,
+      "val_pr_auc": 0.8607594873113569,
+      "best_iter": 184
+    }
+  ],
+  "iterations": [
+    332,
+    85,
+    125,
+    2,
+    109,
+    150
+  ],
+  "importance": [
+    {
+      "feature": "fuck",
+      "gain": 2324970.8451951295
+    },
+    {
+      "feature": "die",
+      "gain": 1445521.9081268907
+    },
+    {
+      "feature": "fucking",
+      "gain": 1182001.6669130921
+    },
+    {
+      "feature": "you",
+      "gain": 930470.8993919343
+    },
+    {
+      "feature": "upper_ratio",
+      "gain": 919781.884334743
+    },
+    {
+      "feature": "kill",
+      "gain": 849348.5251214802
+    },
+    {
+      "feature": "ass",
+      "gain": 609494.5105670393
+    },
+    {
+      "feature": "gay",
+      "gain": 599886.8333397508
+    },
+    {
+      "feature": "shit",
+      "gain": 382416.43697062135
+    },
+    {
+      "feature": "bitch",
+      "gain": 293333.42731040716
+    },
+    {
+      "feature": "as",
+      "gain": 211752.29440674186
+    },
+    {
+      "feature": "death",
+      "gain": 205126.56757488847
+    },
+    {
+      "feature": "that",
+      "gain": 203224.30361899734
+    },
+    {
+      "feature": "dick",
+      "gain": 172624.61910659075
+    },
+    {
+      "feature": "will",
+      "gain": 166378.78519263864
+    },
+    {
+      "feature": "stupid",
+      "gain": 160529.17586046457
+    },
+    {
+      "feature": "to",
+      "gain": 138960.15811777115
+    },
+    {
+      "feature": "going to",
+      "gain": 131582.6403825879
+    },
+    {
+      "feature": "in",
+      "gain": 128484.3649224937
+    },
+    {
+      "feature": "if",
+      "gain": 112074.55228418112
+    },
+    {
+      "feature": "but",
+      "gain": 109049.6530238241
+    },
+    {
+      "feature": "life",
+      "gain": 100633.33618226647
+    },
+    {
+      "feature": "rape",
+      "gain": 93440.30716562271
+    },
+    {
+      "feature": "bastard",
+      "gain": 91845.37032046914
+    },
+    {
+      "feature": "homosexual",
+      "gain": 81582.22508174181
+    }
+  ],
+  "engineered_importance": {
+    "len_chars": 49694.326851665974,
+    "len_words": 74036.4757155925,
+    "upper_ratio": 919781.884334743,
+    "n_excl": 81483.38206920028,
+    "n_quest": 5953.143570810556,
+    "has_ip": 0.0,
+    "has_url": 0.0,
+    "has_repeat": 0.0,
+    "punct_ratio": 62005.49262738228
+  },
+  "test": {
+    "toxic": {
+      "roc_auc": 0.9578592481625806,
+      "pr_auc": 0.7630096322549372,
+      "f1": 0.6470028544243578,
+      "precision": 0.5271317829457365,
+      "recall": 0.8374384236453202,
+      "fpr": 0.07903192371475953,
+      "threshold": 0.5783901167601927
+    },
+    "severe_toxic": {
+      "roc_auc": 0.9136607822829128,
+      "pr_auc": 0.15682383051651297,
+      "f1": 0.2350674373795761,
+      "precision": 0.15378151260504203,
+      "recall": 0.4986376021798365,
+      "fpr": 0.015830595337284432,
+      "threshold": 0.34409514349162207
+    },
+    "obscene": {
+      "roc_auc": 0.9694687607728006,
+      "pr_auc": 0.752585886080691,
+      "f1": 0.6678512200900261,
+      "precision": 0.5933487686802779,
+      "recall": 0.7637496613383907,
+      "fpr": 0.03204670990429114,
+      "threshold": 0.7244328477087251
+    },
+    "threat": {
+      "roc_auc": 0.5369900802217077,
+      "pr_auc": 0.11361362721298358,
+      "f1": 0.30403800475059384,
+      "precision": 0.3047619047619048,
+      "recall": 0.3033175355450237,
+      "fpr": 0.002289585522292095,
+      "threshold": 0.9999999999796381
+    },
+    "insult": {
+      "roc_auc": 0.9615135351926226,
+      "pr_auc": 0.6943586704510977,
+      "f1": 0.6299279355659178,
+      "precision": 0.6106849315068493,
+      "recall": 0.6504231105923548,
+      "fpr": 0.023467820514937822,
+      "threshold": 0.8151813099814077
+    },
+    "identity_hate": {
+      "roc_auc": 0.9135719698032597,
+      "pr_auc": 0.284686576290086,
+      "f1": 0.4049586776859504,
+      "precision": 0.3972972972972973,
+      "recall": 0.41292134831460675,
+      "fpr": 0.0070496001011601805,
+      "threshold": 0.41163369868177013
+    },
+    "any": {
+      "roc_auc": 0.9517626066647145,
+      "pr_auc": 0.6212269802695318,
+      "f1": 0.6378519973804846,
+      "precision": 0.5075800644305477,
+      "recall": 0.8580810507768701,
+      "fpr": 0.09001472243872867,
+      "threshold": 0.6092916791736136
+    },
+    "macro_roc_auc": 0.8755107294059807,
+    "macro_pr_auc": 0.4608463704677181
+  },
+  "ci": {
+    "pr_auc": [
+      0.6084897789486965,
+      0.6348850621645725
+    ],
+    "f1": [
+      0.6299022342619347,
+      0.6461938534291358
+    ],
+    "macro_roc_auc": [
+      0.8635874834250513,
+      0.8871141950542228
+    ]
+  },
+  "train_time_s": 24453.445791482925,
+  "predict_ms": 0.24102781626040023,
+  "size_mb": 10.376405715942383
+}

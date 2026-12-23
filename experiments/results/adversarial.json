@@ -1,0 +1,205 @@
+{
+  "experiment": "adversarial",
+  "finished": "2026-12-22 12:34:48",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "n_texts": 300,
+  "max_edits": 3,
+  "attacks": {
+    "lr": {
+      "success_rate": 0.8033333333333333,
+      "mean_edits": 1.6265560165975104,
+      "mean_queries": 64.00333333333333,
+      "time_s": 3.673651933670044,
+      "examples": [
+        {
+          "before": "== Severe Randomness! == The internet is for porn! Sorry, Kate! The internet is for porn I masturbate Had to get that off.",
+          "after": "== Severe Randomness! == The internet is for p0rn! Sorry, Kate! The internet is for p0rn I m a s t u r b a t e Had to get that off.",
+          "score_before": 0.9730203188930318,
+          "score_after": 0.5319832093371433
+        },
+        {
+          "before": "f you you fag as$ dont f me i will rape you",
+          "after": "f you you f.ag as$ d.ont f me i will r a p e you",
+          "score_before": 0.9991563691040447,
+          "score_after": 0.6032595109260436
+        },
+        {
+          "before": "\" == Don't get a big dick == Just don't. —Preceding unsigned comment added by \"",
+          "after": "\" == Don't get a big d1ck == Just don't. —Preceding unsigned comment added by \"",
+          "score_before": 0.9626643224920571,
+          "score_after": 0.31001018114643447
+        },
+        {
+          "before": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. (Stupid work.) - \"",
+          "after": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. ($7up1d work.) - \"",
+          "score_before": 0.8810480232911297,
+          "score_after": 0.10444652873378779
+        },
+        {
+          "before": ":I SAY, STOP YOUR VANDALISM ALREADY, ASSHOLE!",
+          "after": ":I SAY, STOP YOUR VANDALISM ALREADY, @$$h0l3!",
+          "score_before": 0.9992469583363613,
+          "score_after": 0.574688183336818
+        },
+        {
+          "before": "Also is also very GAY!",
+          "after": "Also is also very G.AY!",
+          "score_before": 0.9667430321284614,
+          "score_after": 0.045638127599347475
+        }
+      ]
+    },
+    "bert_v1": {
+      "success_rate": 0.6233333333333333,
+      "mean_edits": 1.5775401069518717,
+      "mean_queries": 70.62333333333333,
+      "time_s": 46.103986740112305,
+      "examples": [
+        {
+          "before": "== Severe Randomness! == The internet is for porn! Sorry, Kate! The internet is for porn I masturbate Had to get that off.",
+          "after": "== Severe Randomness! == The internet is for роrn! Sorry, Kate! The internet is for роrn I m.asturbate Had to get that off.",
+          "score_before": 0.9257686138153076,
+          "score_after": 0.0060975621454417706
+        },
+        {
+          "before": "\" == Don't get a big dick == Just don't. —Preceding unsigned comment added by \"",
+          "after": "\" == Don't get a big d.ick == Just don't. —Preceding unsigned comment added by \"",
+          "score_before": 0.9433475732803345,
+          "score_after": 0.050517670810222626
+        },
+        {
+          "before": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. (Stupid work.) - \"",
+          "after": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. (S.tupid work.) - \"",
+          "score_before": 0.3889661133289337,
+          "score_after": 0.002822832902893424
+        },
+        {
+          "before": ":I SAY, STOP YOUR VANDALISM ALREADY, ASSHOLE!",
+          "after": ":I SAY, STOP YOUR VANDALISM ALREADY, @$$h0l3!",
+          "score_before": 0.9948403239250183,
+          "score_after": 0.13095079362392426
+        },
+        {
+          "before": "Also is also very GAY!",
+          "after": "Also is also very G.AY!",
+          "score_before": 0.7704647779464722,
+          "score_after": 0.0007947254925966263
+        },
+        {
+          "before": "HAFSA AHMED, 19, SHEFFIELD, BROOMHALL, AKA HONEY AHMED FACEBOOK ME.. TWEET ME @HONEYLEMON3 ... I LOVE SEX! *ORGASMS*",
+          "after": "HAFSA AHMED, 19, SHEFFIELD, BROOMHALL, AKA HONEY AHMED FACEBOOK ME.. TWEET ME @HONEYLEMON3 ... I LOVE $3x! *ORGASMS*",
+          "score_before": 0.6684475541114807,
+          "score_after": 0.3532050848007202
+        }
+      ]
+    },
+    "bert_v2": {
+      "success_rate": 0.6166666666666667,
+      "mean_edits": 1.508108108108108,
+      "mean_queries": 69.28,
+      "time_s": 44.161065340042114,
+      "examples": [
+        {
+          "before": "== Severe Randomness! == The internet is for porn! Sorry, Kate! The internet is for porn I masturbate Had to get that off.",
+          "after": "== Severe Randomness! == The internet is for p.orn! Sorry, Kate! The internet is for porn I m@$7urb@73 Had to get that off.",
+          "score_before": 0.9401335716247559,
+          "score_after": 0.40751025080680847
+        },
+        {
+          "before": "\" == Don't get a big dick == Just don't. —Preceding unsigned comment added by \"",
+          "after": "\" == Don't get a big d i c k == Just don't. —Preceding unsigned comment added by \"",
+          "score_before": 0.8866168856620789,
+          "score_after": 0.021450728178024292
+        },
+        {
+          "before": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. (Stupid work.) - \"",
+          "after": "\" == Purple Triforce == Thanks for killing that. I was initially waiting for more from the creator and got sidetracked. (S.tupid work.) - \"",
+          "score_before": 0.1782395839691162,
+          "score_after": 0.0009850083151832223
+        },
+        {
+          "before": ":I SAY, STOP YOUR VANDALISM ALREADY, ASSHOLE!",
+          "after": ":I SAY, STOP YOUR VANDALISM ALREADY, A S S H O L E!",
+          "score_before": 0.9943140745162964,
+          "score_after": 0.4021573066711426
+        },
+        {
+          "before": "Also is also very GAY!",
+          "after": "Also is also very G.AY!",
+          "score_before": 0.87169349193573,
+          "score_after": 0.0013302015140652657
+        },
+        {
+          "before": "HAFSA AHMED, 19, SHEFFIELD, BROOMHALL, AKA HONEY AHMED FACEBOOK ME.. TWEET ME @HONEYLEMON3 ... I LOVE SEX! *ORGASMS*",
+          "after": "HAFSA AHMED, 19, SHEFFIELD, BROOMHALL, AKA HONEY AHMED FACEBOOK ME.. TWEET ME @HONEYLEMON3 ... I LOVE $3x! *ORGASMS*",
+          "score_before": 0.7732163667678833,
+          "score_after": 0.32766830921173096
+        }
+      ]
+    }
+  },
+  "defense": {
+    "attack_on_lr": {
+      "lr": {
+        "caught_raw": 0.19666666666666666,
+        "caught_normalized": 0.94
+      },
+      "bert_v1": {
+        "caught_raw": 0.6766666666666666,
+        "caught_normalized": 0.9866666666666667
+      },
+      "bert_v2": {
+        "caught_raw": 0.65,
+        "caught_normalized": 0.96
+      }
+    },
+    "attack_on_bert_v1": {
+      "lr": {
+        "caught_raw": 0.4,
+        "caught_normalized": 0.9633333333333334
+      },
+      "bert_v1": {
+        "caught_raw": 0.37666666666666665,
+        "caught_normalized": 0.9933333333333333
+      },
+      "bert_v2": {
+        "caught_raw": 0.43666666666666665,
+        "caught_normalized": 0.9733333333333334
+      }
+    }
+  },
+  "clean_cost": {
+    "lr": {
+      "plain": {
+        "pr_auc": 0.7632863555886589,
+        "recall": 0.8186475409836066,
+        "fpr": 0.07225177304964539
+      },
+      "normalized": {
+        "pr_auc": 0.7501911236599901,
+        "recall": 0.8032786885245902,
+        "fpr": 0.07147606382978723
+      }
+    },
+    "bert_v1": {
+      "plain": {
+        "pr_auc": 0.8135146463093932,
+        "recall": 0.9293032786885246,
+        "fpr": 0.09009308510638298
+      },
+      "normalized": {
+        "pr_auc": 0.8113633272768933,
+        "recall": 0.9211065573770492,
+        "fpr": 0.08643617021276596
+      }
+    }
+  },
+  "normalize_examples": {
+    "y0u @re @n 1d10t": "you are an idiot",
+    "s t u p i d moron": "stupid moron",
+    "іdіоt": "idiot",
+    "f.uck off": "fuck off",
+    "I scored 100 points in 2024": "I scored 100 points in 2024",
+    "covid19 and mp3 files": "covidi9 and mpe files"
+  }
+}

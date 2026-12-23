@@ -1,0 +1,27 @@
+joinJury                           gas  472015  https://sepolia.etherscan.io/tx/0x04d3a3bf43c21516d50d31d687586b3eb4837ac772934b1b12b21db2c63c861c
+joinJury                           gas  374095  https://sepolia.etherscan.io/tx/0x6d5e3b3cb16e81b8a0218d079cb3e64d1b612149ad28cc57ffb4464c499d071e
+joinJury                           gas  374095  https://sepolia.etherscan.io/tx/0x5a0e8af7deb1fda39f745bc4590ef381fd7252fbd12ad9a885bb3c4503d69473
+createPost                         gas  475888  https://sepolia.etherscan.io/tx/0x1bd34e5da36db2bee23f8884f86ededb7087fa82a8b8c63b93ad106d10e198fc
+допис 7: Pending, у сховищі 4931a027-1db8-4652-a201-fe01cac10c71
+перевірка цілісності в контракті: true
+допис 7: score 9900 bps, мітки 010001, tx 0xe2807bf412532db2d6bfdcea0afd74e5173163de10315895301727683d16cc47
+допис 7: Hidden
+openAppeal                         gas 1435965  https://sepolia.etherscan.io/tx/0x5768a0f50afd9cd4fc9a8059dcb9107247845e38c5b6c1e7773a16d638f7c07c
+апеляція 1, допис 7: UnderAppeal
+журі за жеребом: 0x820022, 0xDC5C90, 0xaaEfaA
+commitVote (присяжний 1)           gas  135029  https://sepolia.etherscan.io/tx/0x109fd7d44930ce769ecc6915bb95629ac3eb896b1d357caeb8c6f9ef19b03c63
+commitVote (присяжний 2)           gas  135029  https://sepolia.etherscan.io/tx/0xc9e94c7c2a307ab7c5daf8487637cd20fc220cbf48c6906eabc755cc0a13a35e
+commitVote (присяжний 3)           gas  135029  https://sepolia.etherscan.io/tx/0x33462adf53a16e4fed201266b5422d87503ccf3e76420d4174bf1c7986ed29e8
+очікування 300 с у реальному часі...
+revealVote (присяжний 1: за автора) gas  144791  https://sepolia.etherscan.io/tx/0xec91bbe5e8b9ce68b3c53f40b726be2e77c114e9ba0be942aed1d4cd4bea65b6
+revealVote (присяжний 2: за автора) gas  144791  https://sepolia.etherscan.io/tx/0x6f3eaabbb59ceb43d037608f61fb26194c315e97d714439eecf73f5f02c13f4d
+revealVote (присяжний 3: проти)    gas  144769  https://sepolia.etherscan.io/tx/0x6949833dad4473c78524a2e5fc90d3ebf017a4d69383d849ad510957bdaf2545
+очікування 300 с у реальному часі...
+resolve                            gas  641858  https://sepolia.etherscan.io/tx/0x863438c0b300893b36d7a49b93639391281f1404301b9626add9efaf25dfd61f
+допис 7: Restored, рішення моделі overturned=true
+репутація автора: 1, до виведення: 0.001 ETH
+withdraw (автор)                   gas   40556  https://sepolia.etherscan.io/tx/0xaca4e7cb9e438f141811589b2bb69602ddb2cd69801773f1da217664f5bfa821
+статистика моделі: рішень 7, приховано 3, скасовано 1
+газ головного сценарію без реєстрації присяжних: 3829887
+тимчасові гаманці повернули залишок деплоєру
+деталі: https://sepolia.etherscan.io/tx/0xaca4e7cb9e438f141811589b2bb69602ddb2cd69801773f1da217664f5bfa821

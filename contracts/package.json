@@ -1,0 +1,36 @@
+{
+  "name": "toxguard-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ToxGuard: контракти дописів, ML-модерації та апеляцій (ЛР2 ТБМН)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "gas": "node scripts/gas.js",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "seed:local": "hardhat run scripts/seed.js --network localhost",
+    "oracle:local": "hardhat run scripts/oracle-stub.js --network localhost",
+    "scenario:local": "hardhat run scripts/scenario.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "seed:sepolia": "hardhat run scripts/seed.js --network sepolia",
+    "oracle:sepolia": "hardhat run scripts/oracle-stub.js --network sepolia",
+    "scenario:sepolia": "hardhat run scripts/scenario.js --network sepolia",
+    "verify": "hardhat run scripts/verify.js --network sepolia",
+    "integrity:local": "hardhat run scripts/integrity.js --network localhost",
+    "integrity:sepolia": "hardhat run scripts/integrity.js --network sepolia",
+    "model:local": "hardhat run scripts/register-model.js --network localhost",
+    "model:sepolia": "hardhat run scripts/register-model.js --network sepolia"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.30.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "ethers": "^6.18.0"
+  }
+}

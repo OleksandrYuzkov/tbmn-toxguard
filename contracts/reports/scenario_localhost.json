@@ -1,0 +1,121 @@
+{
+  "network": "localhost",
+  "postId": 1,
+  "appealId": 1,
+  "storeId": "80d2e665-1095-4eea-878e-6f414ccd24d7",
+  "totalGas": 1190964,
+  "steps": [
+    {
+      "step": "joinJury",
+      "hash": "0x9f3d4682c9a8dd0dfdd9a0db8f55ae3e601dc75d5fbe00a824a2f3794bf1dbb0",
+      "gasUsed": 119535,
+      "block": 9,
+      "data": "0xbd18f44c",
+      "calldataBytes": 4
+    },
+    {
+      "step": "joinJury",
+      "hash": "0xdc21598cd4f7b912aa8a82586b788eb938a9a220a99d0de1e0a90bacbe92e2ef",
+      "gasUsed": 102435,
+      "block": 10,
+      "data": "0xbd18f44c",
+      "calldataBytes": 4
+    },
+    {
+      "step": "joinJury",
+      "hash": "0x86114b4d2c8af5280066d52a038ed3118e3fb026c4214d1e3329333a1018453b",
+      "gasUsed": 102435,
+      "block": 11,
+      "data": "0xbd18f44c",
+      "calldataBytes": 4
+    },
+    {
+      "step": "createPost",
+      "hash": "0x9165ba196b8aa4f630cdf7cdd9eabf92a7dd12de7faa9fb286b0061bf6af0aac",
+      "gasUsed": 139908,
+      "block": 12,
+      "data": "0x325b52f71b6f8477544ac6ba58ed1f8153b03cc3764ee3f87576c221a50633622f563d4930f31b8d4936bb87b699ee49d225b7f1c63968d885e27f25487af91ed3854b2d",
+      "calldataBytes": 68
+    },
+    {
+      "step": "submitDecision #1",
+      "hash": "0xeaf2175c399a0e8aee3ad11199a56e94133af9a83babd184ba0a75ded32df6e9",
+      "gasUsed": 123422,
+      "block": 13,
+      "data": "0x55e4d2fc0000000000000000000000000000000000000000000000000000000000000001bc6f0a437e945138fbbc235e3b42a324e7639dc5374f9847ce092d47ede809dc1b6f8477544ac6ba58ed1f8153b03cc3764ee3f87576c221a50633622f563d4900000000000000000000000000000000000000000000000000000000000026ac0000000000000000000000000000000000000000000000000000000000000011",
+      "calldataBytes": 164
+    },
+    {
+      "step": "openAppeal",
+      "hash": "0xf4a3c5dbf52865249592e01ba4a389e426c3a107c495141f44cd5c7281ed6651",
+      "gasUsed": 347523,
+      "block": 14,
+      "data": "0xe62e80b20000000000000000000000000000000000000000000000000000000000000001",
+      "calldataBytes": 36
+    },
+    {
+      "step": "commitVote (присяжний 1)",
+      "hash": "0x3e24971e49dc021578fc1208d7f81c40db8f3e1e15782767e453b00638abf099",
+      "gasUsed": 53009,
+      "block": 15,
+      "data": "0x9da691800000000000000000000000000000000000000000000000000000000000000001d507289482c0ea27136be9a1513a2daf34299cb9fea013898254c5ed41d4f87b",
+      "calldataBytes": 68
+    },
+    {
+      "step": "commitVote (присяжний 2)",
+      "hash": "0x6a6b6606328e5ac64906d310124bc70e3aede306c1b025b0d088390e335448a1",
+      "gasUsed": 53009,
+      "block": 16,
+      "data": "0x9da69180000000000000000000000000000000000000000000000000000000000000000176b05519ee849f72b4e0d3155423d084497687e5d4ad7aa7b25d50d134af1bcf",
+      "calldataBytes": 68
+    },
+    {
+      "step": "commitVote (присяжний 3)",
+      "hash": "0xa5d06fed13d61fdfdf6fd4eb28edf154c20e1f0817ee83ba0966d06a212df621",
+      "gasUsed": 53009,
+      "block": 17,
+      "data": "0x9da6918000000000000000000000000000000000000000000000000000000000000000013f4d6d522cb9a7596cd9ff0f42d206f6b2710fe93ffa876f1a0dc866437cc6c2",
+      "calldataBytes": 68
+    },
+    {
+      "step": "revealVote (присяжний 1: за автора)",
+      "hash": "0xa3de7a8d95742de700720572a83e020350ae585f8a234154e9d26a0ff221914f",
+      "gasUsed": 55571,
+      "block": 19,
+      "data": "0xfacc092f00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001de727a04220cd17b1aa9773ffa5adeef3eacc802898509a0b8f05bee8d6fb539",
+      "calldataBytes": 100
+    },
+    {
+      "step": "revealVote (присяжний 2: за автора)",
+      "hash": "0x5224c5115590515bbadbc67d853c7b7efa51535d9405c81209a3e6cff3cb1a22",
+      "gasUsed": 55571,
+      "block": 20,
+      "data": "0xfacc092f00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001742e4b1dd5c250b07773dbc54dcecc4a72e009c2b7b7989226f13a2124962b3d",
+      "calldataBytes": 100
+    },
+    {
+      "step": "revealVote (присяжний 3: проти)",
+      "hash": "0x79d59beb1c3f69021c57997701b554583ee2423586c745fdc57c098f37349d06",
+      "gasUsed": 55537,
+      "block": 21,
+      "data": "0xfacc092f00000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000763222cb2649be850019dcfb2ade4b5f5a16aa8a185fafea52c53dad97d30f35",
+      "calldataBytes": 100
+    },
+    {
+      "step": "resolve",
+      "hash": "0x0cde166f9d8aa1047689ddb26a0df066b2607f2defaddd3f1afe545a5e80c548",
+      "gasUsed": 222010,
+      "block": 23,
+      "data": "0x4f896d4f0000000000000000000000000000000000000000000000000000000000000001",
+      "calldataBytes": 36
+    },
+    {
+      "step": "withdraw (автор)",
+      "hash": "0x74980617d823bb284b0ab0bf9a378a04ce4eae7b02f15a51a88e43a67ec20f5f",
+      "gasUsed": 32395,
+      "block": 24,
+      "data": "0x3ccfd60b",
+      "calldataBytes": 4
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\eth_utils\functional.py:49: UserWarning: The log with transaction hash: HexBytes('0xedfc79335abdfc0d85525f4b6013e36572b2155ae7d3422048be81430f9d8020') and logIndex: 1 encountered the following error during processing: MismatchedABI(The event signature did not match the provided ABI). It has been discarded.
+  return callback(fn(*args, **kwargs))
+0 Restored 8.54 s
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\eth_utils\functional.py:49: UserWarning: The log with transaction hash: HexBytes('0x8b081801da9c4afa06f0d5dfe2d04d5e3cb29b16cf0b90e792d360651fd41779') and logIndex: 1 encountered the following error during processing: MismatchedABI(The event signature did not match the provided ABI). It has been discarded.
+  return callback(fn(*args, **kwargs))
+1 Restored 7.69 s
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\eth_utils\functional.py:49: UserWarning: The log with transaction hash: HexBytes('0x1e75d3f17ec4bff6012a06b7a3f818358a933b5360f71d61b95faf7cc29b2253') and logIndex: 1 encountered the following error during processing: MismatchedABI(The event signature did not match the provided ABI). It has been discarded.
+  return callback(fn(*args, **kwargs))
+2 Restored 9.32 s
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\eth_utils\functional.py:49: UserWarning: The log with transaction hash: HexBytes('0xef79e9f1d279f95e8e17a0270dd9d85c7337527364bcc60001dd2d84747292ca') and logIndex: 1 encountered the following error during processing: MismatchedABI(The event signature did not match the provided ABI). It has been discarded.
+  return callback(fn(*args, **kwargs))
+3 Restored 6.77 s
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\eth_utils\functional.py:49: UserWarning: The log with transaction hash: HexBytes('0xc266653e621ea1bcf0fa66264d20967fe0d485647eb2726963bed346b270aa3f') and logIndex: 1 encountered the following error during processing: MismatchedABI(The event signature did not match the provided ABI). It has been discarded.
+  return callback(fn(*args, **kwargs))
+4 Restored 7.77 s
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\scenario.json

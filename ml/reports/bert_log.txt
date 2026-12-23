@@ -1,0 +1,21 @@
+токенізація 58 с, обрізано до 128 токенів: 18.997%
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'lr': 2e-05, 'val_pr_auc': 0.9033632740329851, 'time_s': 260.13268971443176}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'lr': 3e-05, 'val_pr_auc': 0.9060075621977787, 'time_s': 195.86029601097107}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'lr': 5e-05, 'val_pr_auc': 0.9086293413072671, 'time_s': 172.85004353523254}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'epoch': 0.25, 'train_loss': 0.10592676820676553, 'val_loss': 0.04654797911643982, 'val_pr_auc': 0.8985489731144756}
+{'epoch': 0.5, 'train_loss': 0.04460174610533775, 'val_loss': 0.04268098250031471, 'val_pr_auc': 0.9099910011473972}
+{'epoch': 0.75, 'train_loss': 0.04260814555845837, 'val_loss': 0.04102255403995514, 'val_pr_auc': 0.916843988914892}
+{'epoch': 1.0, 'train_loss': 0.03981697078187293, 'val_loss': 0.04062585160136223, 'val_pr_auc': 0.9192532298781649}
+{'epoch': 1.25, 'train_loss': 0.03235714359809201, 'val_loss': 0.04042430967092514, 'val_pr_auc': 0.9214460750631076}
+{'epoch': 1.5, 'train_loss': 0.03158228131538028, 'val_loss': 0.03956356272101402, 'val_pr_auc': 0.9235934861920876}
+{'epoch': 1.75, 'train_loss': 0.03160097600884976, 'val_loss': 0.038700416684150696, 'val_pr_auc': 0.9255732363999435}
+{'epoch': 2.0, 'train_loss': 0.029532896842975987, 'val_loss': 0.03909993916749954, 'val_pr_auc': 0.9251246872632615}
+test any {'roc_auc': 0.9728471306586856, 'pr_auc': 0.8134638049626306, 'f1': 0.6683176870356505, 'precision': 0.5217625899280576, 'recall': 0.9293608841902932, 'fpr': 0.09211050489304581, 'threshold': 0.376852422952652} macro ROC 0.9852906759555807 CI {'pr_auc': [0.8050071518370647, 0.8219954516003963], 'f1': [0.6601257584337172, 0.6757009349400055], 'macro_roc_auc': [0.9844542167123225, 0.9860614197224674]}

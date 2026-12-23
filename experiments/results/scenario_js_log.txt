@@ -1,0 +1,24 @@
+joinJury                           gas  119535  0x9f3d4682c9a8dd0dfdd9a0db8f55ae3e601dc75d5fbe00a824a2f3794bf1dbb0
+joinJury                           gas  102435  0xdc21598cd4f7b912aa8a82586b788eb938a9a220a99d0de1e0a90bacbe92e2ef
+joinJury                           gas  102435  0x86114b4d2c8af5280066d52a038ed3118e3fb026c4214d1e3329333a1018453b
+createPost                         gas  139908  0x9165ba196b8aa4f630cdf7cdd9eabf92a7dd12de7faa9fb286b0061bf6af0aac
+допис 1: Pending, у сховищі 80d2e665-1095-4eea-878e-6f414ccd24d7
+перевірка цілісності в контракті: true
+допис 1: score 9900 bps, мітки 010001, tx 0xeaf2175c399a0e8aee3ad11199a56e94133af9a83babd184ba0a75ded32df6e9
+допис 1: Hidden
+openAppeal                         gas  347523  0xf4a3c5dbf52865249592e01ba4a389e426c3a107c495141f44cd5c7281ed6651
+апеляція 1, допис 1: UnderAppeal
+журі за жеребом: 0x996550, 0x14dC79, 0x976EA7
+commitVote (присяжний 1)           gas   53009  0x3e24971e49dc021578fc1208d7f81c40db8f3e1e15782767e453b00638abf099
+commitVote (присяжний 2)           gas   53009  0x6a6b6606328e5ac64906d310124bc70e3aede306c1b025b0d088390e335448a1
+commitVote (присяжний 3)           gas   53009  0xa5d06fed13d61fdfdf6fd4eb28edf154c20e1f0817ee83ba0966d06a212df621
+revealVote (присяжний 1: за автора) gas   55571  0xa3de7a8d95742de700720572a83e020350ae585f8a234154e9d26a0ff221914f
+revealVote (присяжний 2: за автора) gas   55571  0x5224c5115590515bbadbc67d853c7b7efa51535d9405c81209a3e6cff3cb1a22
+revealVote (присяжний 3: проти)    gas   55537  0x79d59beb1c3f69021c57997701b554583ee2423586c745fdc57c098f37349d06
+resolve                            gas  222010  0x0cde166f9d8aa1047689ddb26a0df066b2607f2defaddd3f1afe545a5e80c548
+допис 1: Restored, рішення моделі overturned=true
+репутація автора: 1, до виведення: 0.01 ETH
+withdraw (автор)                   gas   32395  0x74980617d823bb284b0ab0bf9a378a04ce4eae7b02f15a51a88e43a67ec20f5f
+статистика моделі: рішень 1, приховано 1, скасовано 1
+газ головного сценарію без реєстрації присяжних: 1190964
+деталі: 0x74980617d823bb284b0ab0bf9a378a04ce4eae7b02f15a51a88e43a67ec20f5f

@@ -1,0 +1,15 @@
+{
+  "train_raw": 159571,
+  "test_scored": 63978,
+  "conflict_keys": 78,
+  "conflict_rows": 172,
+  "duplicate_rows_removed": 729,
+  "train_in_test_removed": 258,
+  "train_rows": 142570,
+  "train_any_share": 0.1011,
+  "val_rows": 15842,
+  "val_any_share": 0.1011,
+  "test_rows": 63978,
+  "test_any_share": 0.0976,
+  "leak_check": "train/val/test не мають спільних текстів після нормалізації"
+}

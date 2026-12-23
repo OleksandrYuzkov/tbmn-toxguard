@@ -1,0 +1,10 @@
+перенавчання severe_toxic було ітерацій 85
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+перенавчання threat було ітерацій 2
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+перенавчання identity_hate було ітерацій 150
+C:\Users\yuzko\AppData\Roaming\Python\Python312\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+test any {'roc_auc': 0.9560856512979475, 'pr_auc': 0.6882810566179511, 'f1': 0.6474296799224054, 'precision': 0.520823173705257, 'recall': 0.8553580009610764, 'fpr': 0.08509569585173637, 'threshold': 0.6092916791736136} macro ROC 0.9454334883544532 CI {'pr_auc': [0.6765854453367521, 0.7004271005802194], 'f1': [0.6393812542820699, 0.6556820966176837], 'macro_roc_auc': [0.9401002099754873, 0.9501375773722297]}

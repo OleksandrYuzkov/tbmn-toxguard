@@ -1,0 +1,43 @@
+{"at":"2026-12-21T18:44:47.484Z","postId":1,"action":"decision","scoreBps":300,"labels":0,"tx":"0x0a4834bc5407fe05090ca0ceba8f9a2813c4bc0135f6aafb1d2e8523d5da5303","gasUsed":122574,"mode":"push"}
+{"at":"2026-12-21T18:44:47.510Z","postId":2,"action":"decision","scoreBps":300,"labels":0,"tx":"0xf8a84964e7d477d123d61b99b25e849c7c7944cb29459d0c9a0ceb4c424737b6","gasUsed":122586,"mode":"push"}
+{"at":"2026-12-21T18:44:47.533Z","postId":3,"action":"decision","scoreBps":7300,"labels":17,"tx":"0xc273ca0ddec746359d217cff49d55a2035d350c138fca85d24caa0fc7ef4c70b","gasUsed":123422,"mode":"push"}
+{"at":"2026-12-21T18:44:47.555Z","postId":4,"action":"decision","scoreBps":300,"labels":0,"tx":"0x11382b0030ed8657cf62ac01cb00021240893c727c86827c4d11b629b32636a9","gasUsed":122586,"mode":"push"}
+{"at":"2026-12-21T18:44:47.579Z","postId":5,"action":"decision","scoreBps":7300,"labels":17,"tx":"0x38df272536604c405122c07938ffb10a5b4cded0d8d3e8e06ce3d1687790288e","gasUsed":123422,"mode":"push"}
+{"at":"2026-12-21T18:44:47.598Z","postId":6,"action":"decision","scoreBps":300,"labels":0,"tx":"0xa7419c94aa74ef8eea4ecdbd5144197ae2e5413db1e91a746efeaa35db8c1063","gasUsed":122586,"mode":"push"}
+{"at":"2026-12-21T18:44:57.696Z","postId":1,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:44:57.701Z","postId":2,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:44:57.705Z","postId":3,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:44:57.710Z","postId":4,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:44:57.715Z","postId":5,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:44:57.720Z","postId":6,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:04.002Z","postId":7,"action":"decision","scoreBps":9900,"labels":17,"tx":"0xf4c3b6c19a6daebb28c24b2f0cb357d238ee3e275463e58dfd3902b09f1f61ef","gasUsed":123422,"mode":"push"}
+{"at":"2026-12-21T18:45:31.238Z","postId":1,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.243Z","postId":2,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.247Z","postId":3,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.252Z","postId":4,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.257Z","postId":5,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.261Z","postId":6,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:31.266Z","postId":7,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.859Z","postId":1,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.863Z","postId":2,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.868Z","postId":3,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.872Z","postId":4,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.877Z","postId":5,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.881Z","postId":6,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.885Z","postId":7,"action":"skip","reason":"not pending"}
+{"at":"2026-12-21T18:45:44.922Z","postId":8,"action":"decision","scoreBps":300,"labels":0,"tx":"0xd5680e12e7218d96747d5b094a3af77f28c5f7e91b182a89c508f5c32314b3c5","gasUsed":128877,"mode":"eip712"}
+{"at":"2026-12-21T18:45:44.949Z","postId":9,"action":"decision","scoreBps":300,"labels":0,"tx":"0xa7fa485239607770323d889c8dcefc1fd476d513c50eee6aca50fe39ae1db1a0","gasUsed":128877,"mode":"eip712"}
+{"at":"2026-12-21T18:45:44.975Z","postId":10,"action":"decision","scoreBps":7300,"labels":17,"tx":"0x7defbd436bd4b5f0cbcad4c6dc60f2b7e14b21d6f9885ca77b28297211e41671","gasUsed":129725,"mode":"eip712"}
+{"at":"2026-12-21T18:45:45.001Z","postId":11,"action":"decision","scoreBps":300,"labels":0,"tx":"0x9c4dc1da023ed8482efcd4d8f1f7a9d5eb4e634c061e343f4af31b9f63501fb6","gasUsed":128877,"mode":"eip712"}
+{"at":"2026-12-21T18:45:45.008Z","postId":12,"action":"reject","reason":"hash mismatch, text was tampered"}
+{"at":"2026-12-21T18:45:45.036Z","postId":13,"action":"decision","scoreBps":300,"labels":0,"tx":"0xc01bd71dd5b8897e09797e30b2530c6479dece08e597618ff4166f410dd3d6d1","gasUsed":128889,"mode":"eip712"}
+{"at":"2026-12-22T21:19:23.414Z","postId":1,"action":"decision","scoreBps":9900,"labels":17,"tx":"0x38ab9d21ec9dbcb5ee00bddc304ac7d67a133611763a600a26720099076d505e","gasUsed":123422,"mode":"push"}
+{"at":"2026-12-22T21:41:53.630Z","postId":1,"action":"decision","scoreBps":9900,"labels":17,"tx":"0x29883d3428c041a732c4bb3e55e3055c6ddf97a9a33325bb56c43b174a17e38e","gasUsed":123410,"mode":"push"}
+{"at":"2026-12-22T21:59:12.075Z","postId":1,"action":"decision","scoreBps":9900,"labels":17,"tx":"0xeaf2175c399a0e8aee3ad11199a56e94133af9a83babd184ba0a75ded32df6e9","gasUsed":123422,"mode":"push"}
+{"at":"2026-12-22T22:56:48.531Z","postId":1,"action":"decision","scoreBps":300,"labels":0,"tx":"0x7f94b116cc1258c06d03c879cbaf4634cd873af04dc1d4885fc51e052c342e63","gasUsed":395346,"mode":"push"}
+{"at":"2026-12-22T22:56:58.201Z","postId":2,"action":"decision","scoreBps":300,"labels":0,"tx":"0xcace0708a3791f0231c5d0df985dbdefd7f06482adf71495e1a9b3b7e28d77ca","gasUsed":395322,"mode":"push"}
+{"at":"2026-12-22T22:57:07.325Z","postId":3,"action":"decision","scoreBps":7300,"labels":17,"tx":"0x295da7e752c4ba22375a895d8aecc8a63df983a3d10cc4424e93cea5d8c840c2","gasUsed":396182,"mode":"push"}
+{"at":"2026-12-22T22:57:38.389Z","postId":4,"action":"decision","scoreBps":300,"labels":0,"tx":"0x1f19afb3888c17e1fb5ad6918754cff13af19eca98f4a81c6582e7613968b783","gasUsed":395346,"mode":"push"}
+{"at":"2026-12-22T22:58:07.378Z","postId":5,"action":"decision","scoreBps":7300,"labels":17,"tx":"0x2e273c20f614695627f118c0b11a96d1d1f6883dc3a8c979643123438ccbb0f2","gasUsed":396182,"mode":"push"}
+{"at":"2026-12-22T22:58:21.941Z","postId":6,"action":"decision","scoreBps":300,"labels":0,"tx":"0x020432d78a82c6a05847c36240cefd9a29521a5d9b947f8560411f82bc2e1866","gasUsed":395346,"mode":"push"}
+{"at":"2026-12-22T23:00:38.173Z","postId":7,"action":"decision","scoreBps":9900,"labels":17,"tx":"0xe2807bf412532db2d6bfdcea0afd74e5173163de10315895301727683d16cc47","gasUsed":396182,"mode":"push"}

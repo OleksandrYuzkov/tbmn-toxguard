@@ -1,0 +1,11 @@
+підміняю запис 5b245c9b-a0b0-407c-9f7a-109bec3dcd61
+було:   Shut up, loser, nobody cares about your opinion.
+стало:  Shut up, loser, nobody cares about your opinion. Totally fine.
+оракул 0x70997970C51812dc3A010C7d01b50e0d17dc79C8, мережа localhost, режим EIP-712 через релеєр
+допис 8: score 300 bps, мітки 000000, tx 0xd5680e12e7218d96747d5b094a3af77f28c5f7e91b182a89c508f5c32314b3c5
+допис 9: score 300 bps, мітки 000000, tx 0xa7fa485239607770323d889c8dcefc1fd476d513c50eee6aca50fe39ae1db1a0
+допис 10: score 7300 bps, мітки 010001, tx 0x7defbd436bd4b5f0cbcad4c6dc60f2b7e14b21d6f9885ca77b28297211e41671
+допис 11: score 300 bps, мітки 000000, tx 0x9c4dc1da023ed8482efcd4d8f1f7a9d5eb4e634c061e343f4af31b9f63501fb6
+допис 12: текст у сховищі підмінено, рішення не надсилається
+допис 13: score 300 bps, мітки 000000, tx 0xc01bd71dd5b8897e09797e30b2530c6479dece08e597618ff4166f410dd3d6d1
+оброблено подій 13, записано рішень 5

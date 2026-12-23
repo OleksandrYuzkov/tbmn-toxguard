@@ -1,0 +1,55 @@
+{
+  "fetchedAt": "2026-12-21T18:46:25.771Z",
+  "usd": {
+    "eth": 1478.52,
+    "pol": 0.055781
+  },
+  "totalGas": 1056773,
+  "networks": {
+    "ethereum": {
+      "block": 26680642,
+      "gasPriceGwei": 0.135586704,
+      "execNative": 0.000143284367946192,
+      "l1DataNative": 0,
+      "totalNative": 0.000143284367946192,
+      "totalUsd": 0.21184880369580378,
+      "nativeToken": "ETH"
+    },
+    "arbitrum": {
+      "block": 535441305,
+      "gasPriceGwei": 0.02,
+      "execNative": 0.00002113546,
+      "l1DataNative": 1.4792e-7,
+      "totalNative": 0.00002128338,
+      "totalUsd": 0.031467902997599995,
+      "nativeToken": "ETH"
+    },
+    "optimism": {
+      "block": 161140002,
+      "gasPriceGwei": 0.001019231,
+      "execNative": 0.000001077095801563,
+      "l1DataNative": 3.5593646056e-8,
+      "totalNative": 0.000001112689447619,
+      "totalUsd": 0.0016451336020936438,
+      "nativeToken": "ETH"
+    },
+    "base": {
+      "block": 73442036,
+      "gasPriceGwei": 0.006,
+      "execNative": 0.000006340638,
+      "l1DataNative": 2.6453551844e-8,
+      "totalNative": 0.000006367091551844,
+      "totalUsd": 0.00941387220123239,
+      "nativeToken": "ETH"
+    },
+    "polygon": {
+      "block": 99448839,
+      "gasPriceGwei": 275,
+      "execNative": 0.290612575,
+      "l1DataNative": 0,
+      "totalNative": 0.290612575,
+      "totalUsd": 0.016210660046075,
+      "nativeToken": "POL"
+    }
+  }
+}

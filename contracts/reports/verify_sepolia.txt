@@ -1,0 +1,4 @@
+Successfully submitted source code for contract
+contracts/PostRegistry.sol:PostRegistry at 0x08A86882318626216419db2e9c767a3835640CcD
+for verification on the block explorer. Waiting for verification result...
+

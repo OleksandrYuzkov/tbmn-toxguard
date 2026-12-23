@@ -1,0 +1,46 @@
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 5000, 'repeat': 0, 'pr_auc': 0.7443119524367928, 'recall': 0.8739754098360656, 'fpr': 0.10760195035460993, 'time_s': 19.33260750770569}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 5000, 'repeat': 1, 'pr_auc': 0.7213770401955668, 'recall': 0.7766393442622951, 'fpr': 0.07890070921985816, 'time_s': 14.675939559936523}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 5000, 'repeat': 2, 'pr_auc': 0.7315363915774004, 'recall': 0.8155737704918032, 'fpr': 0.08233599290780141, 'time_s': 14.61149287223816}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 5000, 'repeat': 3, 'pr_auc': 0.6960735330010857, 'recall': 0.8032786885245902, 'fpr': 0.08433067375886524, 'time_s': 14.657734870910645}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 5000, 'repeat': 4, 'pr_auc': 0.741090404043503, 'recall': 0.8165983606557377, 'fpr': 0.07890070921985816, 'time_s': 14.647444248199463}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 20000, 'repeat': 0, 'pr_auc': 0.7839707016755043, 'recall': 0.9047131147540983, 'fpr': 0.10095301418439716, 'time_s': 57.61780309677124}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 20000, 'repeat': 1, 'pr_auc': 0.7728339572628737, 'recall': 0.9170081967213115, 'fpr': 0.10206117021276596, 'time_s': 57.61765670776367}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 20000, 'repeat': 2, 'pr_auc': 0.75874167021389, 'recall': 0.8586065573770492, 'fpr': 0.08388741134751773, 'time_s': 57.61619162559509}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 20000, 'repeat': 3, 'pr_auc': 0.7712268704837003, 'recall': 0.8965163934426229, 'fpr': 0.09452570921985816, 'time_s': 57.638503551483154}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 20000, 'repeat': 4, 'pr_auc': 0.7711240738173806, 'recall': 0.9088114754098361, 'fpr': 0.10139627659574468, 'time_s': 57.62511110305786}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 60000, 'repeat': 0, 'pr_auc': 0.7780314306213139, 'recall': 0.9006147540983607, 'fpr': 0.08787677304964539, 'time_s': 172.2501196861267}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 60000, 'repeat': 1, 'pr_auc': 0.7965509485188094, 'recall': 0.9108606557377049, 'fpr': 0.08554964539007093, 'time_s': 172.25647354125977}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 60000, 'repeat': 2, 'pr_auc': 0.804285427572035, 'recall': 0.8985655737704918, 'fpr': 0.08820921985815602, 'time_s': 172.27682518959045}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 60000, 'repeat': 3, 'pr_auc': 0.7975022352642157, 'recall': 0.9170081967213115, 'fpr': 0.08953900709219859, 'time_s': 172.24264550209045}
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at distilbert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{'model': 'bert', 'n': 60000, 'repeat': 4, 'pr_auc': 0.8020325802253295, 'recall': 0.9118852459016393, 'fpr': 0.09275265957446809, 'time_s': 172.2838475704193}
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\size_bert.json

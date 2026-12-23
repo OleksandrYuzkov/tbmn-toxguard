@@ -1,0 +1,50 @@
+size 16 [ 105708, 73796 ]
+size 64 [ 105708, 118925 ]
+size 256 [ 105696, 255143 ]
+size 1024 [ 105708, 800018 ]
+size 4096 [ 105696, 2979539 ]
+size 16384 [ 105708, 11697985 ]
+records {
+  records: 1,
+  createPost: 139908,
+  submitDecision: 123422,
+  getPostsByAuthor_estimate: 27504
+}
+records {
+  records: 10,
+  createPost: 105708,
+  submitDecision: 123422,
+  getPostsByAuthor_estimate: 50518
+}
+records {
+  records: 100,
+  createPost: 105708,
+  submitDecision: 123422,
+  getPostsByAuthor_estimate: 280730
+}
+records {
+  records: 500,
+  createPost: 105708,
+  submitDecision: 123422,
+  getPostsByAuthor_estimate: 1305439
+}
+records {
+  records: 1000,
+  createPost: 105708,
+  submitDecision: 123434,
+  getPostsByAuthor_estimate: 2589826
+}
+records {
+  records: 2000,
+  createPost: 105708,
+  submitDecision: 123434,
+  getPostsByAuthor_estimate: 5170318
+}
+jurors 3 212310
+jurors 5 292670
+jurors 7 344082
+jurors 9 405294
+jurors 11 475854
+jurors 13 562904
+jurors 15 588478
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\gas.json

@@ -1,0 +1,26 @@
+central scenario 0 {'restored': True, 'votes': [2, 1]} 0.078
+central scenario 1 {'restored': True, 'votes': [2, 1]} 0.047
+central scenario 2 {'restored': True, 'votes': [2, 1]} 0.033
+central scenario 3 {'restored': True, 'votes': [2, 1]} 0.037
+central scenario 4 {'restored': True, 'votes': [2, 1]} 0.033
+central load 10 0 60.08
+central load 10 1 70.18
+central load 10 2 65.42
+central load 10 3 64.44
+central load 10 4 62.2
+central load 50 0 74.84
+central load 50 1 76.21
+central load 50 2 77.68
+central load 50 3 77.93
+central load 50 4 71.32
+central load 100 0 74.95
+central load 100 1 75.61
+central load 100 2 74.48
+central load 100 3 78.84
+central load 100 4 78.21
+central load 200 0 70.16
+central load 200 1 67.94
+central load 200 2 68.69
+central load 200 3 71.82
+central load 200 4 71.56
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\central.json

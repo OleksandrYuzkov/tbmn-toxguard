@@ -1,0 +1,17 @@
+data/raw/
+data/processed/
+models/*.bin
+models/*.pt
+models/*.onnx
+*.pkl
+.env
+__pycache__/
+.ipynb_checkpoints/
+node_modules/
+artifacts/
+cache/
+coverage/
+dist/
+.venv/
+tests/.*.log
+tests/e2e/out/

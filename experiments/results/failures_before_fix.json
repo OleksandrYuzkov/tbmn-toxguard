@@ -1,0 +1,94 @@
+{
+  "experiment": "failures",
+  "finished": "2026-12-22 09:34:09",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "results": [
+    {
+      "failure": "недоступний оракул",
+      "posts": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "states_during": [
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending"
+      ],
+      "api_during": {
+        "state": "Pending",
+        "decision": null
+      },
+      "recovered_all": true,
+      "recovery_s": 2.1508474000002025,
+      "decisions_per_post": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "lost": 0,
+      "outage_s": 14.757521867752075
+    },
+    {
+      "failure": "недоступний ML-сервіс",
+      "posts": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "states_during": [
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending",
+        "Pending"
+      ],
+      "api_during": {
+        "state": "Pending",
+        "decision": null
+      },
+      "recovered_all": true,
+      "recovery_s": 5.221556299991789,
+      "decisions_per_post": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "lost": 0,
+      "outage_s": 16.6089026927948
+    },
+    {
+      "failure": "недоступне сховище (PostgreSQL)",
+      "write_during": {
+        "status": 500,
+        "body": "Internal Server Error"
+      },
+      "read_during": {
+        "status": 500,
+        "body": "Internal Server Error"
+      },
+      "chain_readable_during": "Pending",
+      "write_after": 201,
+      "old_post_after": 200,
+      "text_kept": true
+    },
+    {
+      "failure": "відхилена транзакція (реєстр на паузі)",
+      "revert": "EnforcedPause",
+      "user_sees": "Контракт зупинено адміністратором.",
+      "send": "Web3RPCError",
+      "text_kept_in_db": true,
+      "note": "текст лишився в БД без postId; після зняття паузи користувач надсилає createPost ще раз"
+    }
+  ]
+}

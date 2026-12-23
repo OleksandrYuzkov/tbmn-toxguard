@@ -1,0 +1,8 @@
+оракул 0x70997970C51812dc3A010C7d01b50e0d17dc79C8, мережа localhost, режим push
+допис 1: score 300 bps, мітки 000000, tx 0x0a4834bc5407fe05090ca0ceba8f9a2813c4bc0135f6aafb1d2e8523d5da5303
+допис 2: score 300 bps, мітки 000000, tx 0xf8a84964e7d477d123d61b99b25e849c7c7944cb29459d0c9a0ceb4c424737b6
+допис 3: score 7300 bps, мітки 010001, tx 0xc273ca0ddec746359d217cff49d55a2035d350c138fca85d24caa0fc7ef4c70b
+допис 4: score 300 bps, мітки 000000, tx 0x11382b0030ed8657cf62ac01cb00021240893c727c86827c4d11b629b32636a9
+допис 5: score 7300 bps, мітки 010001, tx 0x38df272536604c405122c07938ffb10a5b4cded0d8d3e8e06ce3d1687790288e
+допис 6: score 300 bps, мітки 000000, tx 0xa7419c94aa74ef8eea4ecdbd5144197ae2e5413db1e91a746efeaa35db8c1063
+оброблено подій 6, записано рішень 6

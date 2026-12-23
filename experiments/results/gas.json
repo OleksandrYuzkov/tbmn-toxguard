@@ -1,0 +1,737 @@
+{
+  "experiment": "gas",
+  "finished": "2026-12-22T21:58:57.382Z",
+  "repeats": 5,
+  "size": [
+    {
+      "design": "hash",
+      "bytes": 16,
+      "repeat": 0,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16,
+      "repeat": 0,
+      "gas": 73796
+    },
+    {
+      "design": "hash",
+      "bytes": 16,
+      "repeat": 1,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16,
+      "repeat": 1,
+      "gas": 73796
+    },
+    {
+      "design": "hash",
+      "bytes": 16,
+      "repeat": 2,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16,
+      "repeat": 2,
+      "gas": 73796
+    },
+    {
+      "design": "hash",
+      "bytes": 16,
+      "repeat": 3,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16,
+      "repeat": 3,
+      "gas": 73796
+    },
+    {
+      "design": "hash",
+      "bytes": 16,
+      "repeat": 4,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16,
+      "repeat": 4,
+      "gas": 73796
+    },
+    {
+      "design": "hash",
+      "bytes": 64,
+      "repeat": 0,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 64,
+      "repeat": 0,
+      "gas": 118925
+    },
+    {
+      "design": "hash",
+      "bytes": 64,
+      "repeat": 1,
+      "gas": 105684
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 64,
+      "repeat": 1,
+      "gas": 118925
+    },
+    {
+      "design": "hash",
+      "bytes": 64,
+      "repeat": 2,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 64,
+      "repeat": 2,
+      "gas": 118925
+    },
+    {
+      "design": "hash",
+      "bytes": 64,
+      "repeat": 3,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 64,
+      "repeat": 3,
+      "gas": 118925
+    },
+    {
+      "design": "hash",
+      "bytes": 64,
+      "repeat": 4,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 64,
+      "repeat": 4,
+      "gas": 118925
+    },
+    {
+      "design": "hash",
+      "bytes": 256,
+      "repeat": 0,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 256,
+      "repeat": 0,
+      "gas": 255143
+    },
+    {
+      "design": "hash",
+      "bytes": 256,
+      "repeat": 1,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 256,
+      "repeat": 1,
+      "gas": 255143
+    },
+    {
+      "design": "hash",
+      "bytes": 256,
+      "repeat": 2,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 256,
+      "repeat": 2,
+      "gas": 255143
+    },
+    {
+      "design": "hash",
+      "bytes": 256,
+      "repeat": 3,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 256,
+      "repeat": 3,
+      "gas": 255143
+    },
+    {
+      "design": "hash",
+      "bytes": 256,
+      "repeat": 4,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 256,
+      "repeat": 4,
+      "gas": 255143
+    },
+    {
+      "design": "hash",
+      "bytes": 1024,
+      "repeat": 0,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 1024,
+      "repeat": 0,
+      "gas": 800018
+    },
+    {
+      "design": "hash",
+      "bytes": 1024,
+      "repeat": 1,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 1024,
+      "repeat": 1,
+      "gas": 800018
+    },
+    {
+      "design": "hash",
+      "bytes": 1024,
+      "repeat": 2,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 1024,
+      "repeat": 2,
+      "gas": 800018
+    },
+    {
+      "design": "hash",
+      "bytes": 1024,
+      "repeat": 3,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 1024,
+      "repeat": 3,
+      "gas": 800018
+    },
+    {
+      "design": "hash",
+      "bytes": 1024,
+      "repeat": 4,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 1024,
+      "repeat": 4,
+      "gas": 800018
+    },
+    {
+      "design": "hash",
+      "bytes": 4096,
+      "repeat": 0,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 4096,
+      "repeat": 0,
+      "gas": 2979539
+    },
+    {
+      "design": "hash",
+      "bytes": 4096,
+      "repeat": 1,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 4096,
+      "repeat": 1,
+      "gas": 2979539
+    },
+    {
+      "design": "hash",
+      "bytes": 4096,
+      "repeat": 2,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 4096,
+      "repeat": 2,
+      "gas": 2979539
+    },
+    {
+      "design": "hash",
+      "bytes": 4096,
+      "repeat": 3,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 4096,
+      "repeat": 3,
+      "gas": 2979539
+    },
+    {
+      "design": "hash",
+      "bytes": 4096,
+      "repeat": 4,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 4096,
+      "repeat": 4,
+      "gas": 2979539
+    },
+    {
+      "design": "hash",
+      "bytes": 16384,
+      "repeat": 0,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16384,
+      "repeat": 0,
+      "gas": 11697985
+    },
+    {
+      "design": "hash",
+      "bytes": 16384,
+      "repeat": 1,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16384,
+      "repeat": 1,
+      "gas": 11697985
+    },
+    {
+      "design": "hash",
+      "bytes": 16384,
+      "repeat": 2,
+      "gas": 105696
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16384,
+      "repeat": 2,
+      "gas": 11697985
+    },
+    {
+      "design": "hash",
+      "bytes": 16384,
+      "repeat": 3,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16384,
+      "repeat": 3,
+      "gas": 11697985
+    },
+    {
+      "design": "hash",
+      "bytes": 16384,
+      "repeat": 4,
+      "gas": 105708
+    },
+    {
+      "design": "text_on_chain",
+      "bytes": 16384,
+      "repeat": 4,
+      "gas": 11697985
+    }
+  ],
+  "records": [
+    {
+      "records": 1,
+      "createPost": 139908,
+      "submitDecision": 123422,
+      "getPostsByAuthor_estimate": 27504
+    },
+    {
+      "records": 1,
+      "repeat": 1,
+      "createPost": 105696
+    },
+    {
+      "records": 1,
+      "repeat": 2,
+      "createPost": 105708
+    },
+    {
+      "records": 1,
+      "repeat": 3,
+      "createPost": 105696
+    },
+    {
+      "records": 1,
+      "repeat": 4,
+      "createPost": 105708
+    },
+    {
+      "records": 10,
+      "createPost": 105708,
+      "submitDecision": 123422,
+      "getPostsByAuthor_estimate": 50518
+    },
+    {
+      "records": 10,
+      "repeat": 1,
+      "createPost": 105708
+    },
+    {
+      "records": 10,
+      "repeat": 2,
+      "createPost": 105696
+    },
+    {
+      "records": 10,
+      "repeat": 3,
+      "createPost": 105708
+    },
+    {
+      "records": 10,
+      "repeat": 4,
+      "createPost": 105708
+    },
+    {
+      "records": 100,
+      "createPost": 105708,
+      "submitDecision": 123422,
+      "getPostsByAuthor_estimate": 280730
+    },
+    {
+      "records": 100,
+      "repeat": 1,
+      "createPost": 105708
+    },
+    {
+      "records": 100,
+      "repeat": 2,
+      "createPost": 105708
+    },
+    {
+      "records": 100,
+      "repeat": 3,
+      "createPost": 105708
+    },
+    {
+      "records": 100,
+      "repeat": 4,
+      "createPost": 105708
+    },
+    {
+      "records": 500,
+      "createPost": 105708,
+      "submitDecision": 123422,
+      "getPostsByAuthor_estimate": 1305439
+    },
+    {
+      "records": 500,
+      "repeat": 1,
+      "createPost": 105708
+    },
+    {
+      "records": 500,
+      "repeat": 2,
+      "createPost": 105708
+    },
+    {
+      "records": 500,
+      "repeat": 3,
+      "createPost": 105708
+    },
+    {
+      "records": 500,
+      "repeat": 4,
+      "createPost": 105708
+    },
+    {
+      "records": 1000,
+      "createPost": 105708,
+      "submitDecision": 123434,
+      "getPostsByAuthor_estimate": 2589826
+    },
+    {
+      "records": 1000,
+      "repeat": 1,
+      "createPost": 105708
+    },
+    {
+      "records": 1000,
+      "repeat": 2,
+      "createPost": 105696
+    },
+    {
+      "records": 1000,
+      "repeat": 3,
+      "createPost": 105708
+    },
+    {
+      "records": 1000,
+      "repeat": 4,
+      "createPost": 105684
+    },
+    {
+      "records": 2000,
+      "createPost": 105708,
+      "submitDecision": 123434,
+      "getPostsByAuthor_estimate": 5170318
+    },
+    {
+      "records": 2000,
+      "repeat": 1,
+      "createPost": 105708
+    },
+    {
+      "records": 2000,
+      "repeat": 2,
+      "createPost": 105708
+    },
+    {
+      "records": 2000,
+      "repeat": 3,
+      "createPost": 105708
+    },
+    {
+      "records": 2000,
+      "repeat": 4,
+      "createPost": 105708
+    }
+  ],
+  "jurors": [
+    {
+      "jurors": 3,
+      "repeat": 0,
+      "openAppeal": 348557,
+      "resolve": 212310
+    },
+    {
+      "jurors": 3,
+      "repeat": 1,
+      "openAppeal": 349591,
+      "resolve": 212310
+    },
+    {
+      "jurors": 3,
+      "repeat": 2,
+      "openAppeal": 348557,
+      "resolve": 212310
+    },
+    {
+      "jurors": 3,
+      "repeat": 3,
+      "openAppeal": 349591,
+      "resolve": 212310
+    },
+    {
+      "jurors": 3,
+      "repeat": 4,
+      "openAppeal": 349591,
+      "resolve": 212310
+    },
+    {
+      "jurors": 5,
+      "repeat": 0,
+      "openAppeal": 460071,
+      "resolve": 292670
+    },
+    {
+      "jurors": 5,
+      "repeat": 1,
+      "openAppeal": 460071,
+      "resolve": 292670
+    },
+    {
+      "jurors": 5,
+      "repeat": 2,
+      "openAppeal": 455935,
+      "resolve": 292670
+    },
+    {
+      "jurors": 5,
+      "repeat": 3,
+      "openAppeal": 459037,
+      "resolve": 292670
+    },
+    {
+      "jurors": 5,
+      "repeat": 4,
+      "openAppeal": 460071,
+      "resolve": 292670
+    },
+    {
+      "jurors": 7,
+      "repeat": 0,
+      "openAppeal": 573654,
+      "resolve": 344082
+    },
+    {
+      "jurors": 7,
+      "repeat": 1,
+      "openAppeal": 572620,
+      "resolve": 344082
+    },
+    {
+      "jurors": 7,
+      "repeat": 2,
+      "openAppeal": 570552,
+      "resolve": 344082
+    },
+    {
+      "jurors": 7,
+      "repeat": 3,
+      "openAppeal": 567450,
+      "resolve": 344082
+    },
+    {
+      "jurors": 7,
+      "repeat": 4,
+      "openAppeal": 565382,
+      "resolve": 344082
+    },
+    {
+      "jurors": 9,
+      "repeat": 0,
+      "openAppeal": 682067,
+      "resolve": 405294
+    },
+    {
+      "jurors": 9,
+      "repeat": 1,
+      "openAppeal": 682067,
+      "resolve": 405294
+    },
+    {
+      "jurors": 9,
+      "repeat": 2,
+      "openAppeal": 679999,
+      "resolve": 405294
+    },
+    {
+      "jurors": 9,
+      "repeat": 3,
+      "openAppeal": 677931,
+      "resolve": 405194
+    },
+    {
+      "jurors": 9,
+      "repeat": 4,
+      "openAppeal": 686203,
+      "resolve": 405294
+    },
+    {
+      "jurors": 11,
+      "repeat": 0,
+      "openAppeal": 800821,
+      "resolve": 475854
+    },
+    {
+      "jurors": 11,
+      "repeat": 1,
+      "openAppeal": 785311,
+      "resolve": 475854
+    },
+    {
+      "jurors": 11,
+      "repeat": 2,
+      "openAppeal": 785311,
+      "resolve": 475854
+    },
+    {
+      "jurors": 11,
+      "repeat": 3,
+      "openAppeal": 790481,
+      "resolve": 475854
+    },
+    {
+      "jurors": 11,
+      "repeat": 4,
+      "openAppeal": 793583,
+      "resolve": 475854
+    },
+    {
+      "jurors": 13,
+      "repeat": 0,
+      "openAppeal": 908200,
+      "resolve": 562904
+    },
+    {
+      "jurors": 13,
+      "repeat": 1,
+      "openAppeal": 901996,
+      "resolve": 563004
+    },
+    {
+      "jurors": 13,
+      "repeat": 2,
+      "openAppeal": 908200,
+      "resolve": 563004
+    },
+    {
+      "jurors": 13,
+      "repeat": 3,
+      "openAppeal": 901996,
+      "resolve": 563004
+    },
+    {
+      "jurors": 13,
+      "repeat": 4,
+      "openAppeal": 916472,
+      "resolve": 562904
+    },
+    {
+      "jurors": 15,
+      "repeat": 0,
+      "openAppeal": 1023868,
+      "resolve": 588478
+    },
+    {
+      "jurors": 15,
+      "repeat": 1,
+      "openAppeal": 1022834,
+      "resolve": 588378
+    },
+    {
+      "jurors": 15,
+      "repeat": 2,
+      "openAppeal": 1012494,
+      "resolve": 588578
+    },
+    {
+      "jurors": 15,
+      "repeat": 3,
+      "openAppeal": 1009392,
+      "resolve": 588478
+    },
+    {
+      "jurors": 15,
+      "repeat": 4,
+      "openAppeal": 1021800,
+      "resolve": 588478
+    }
+  ]
+}

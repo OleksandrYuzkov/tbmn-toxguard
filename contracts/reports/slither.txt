@@ -1,0 +1,48 @@
+'npx hardhat clean' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\LAB\contracts)
+'npx hardhat clean --global' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\LAB\contracts)
+'npx hardhat compile --force' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\LAB\contracts)
+INFO:Detectors:
+Detector: incorrect-equality
+ModerationEngine.getDecision(uint256) (contracts/ModerationEngine.sol#190-194) uses a dangerous strict equality:
+	- d.decidedAt == 0 (contracts/ModerationEngine.sol#192)
+PostRegistry.getPost(uint256) (contracts/PostRegistry.sol#90-94) uses a dangerous strict equality:
+	- p.state == PostState.None (contracts/PostRegistry.sol#92)
+PostRegistry.verifyContent(uint256,bytes32,string) (contracts/PostRegistry.sol#108-110) uses a dangerous strict equality:
+	- _posts[postId].contentHash == keccak256(bytes)(abi.encodePacked(salt,text)) (contracts/PostRegistry.sol#109)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-strict-equalities
+INFO:Detectors:
+Detector: timestamp
+AppealCourt.openAppeal(uint256) (contracts/AppealCourt.sol#168-188) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > deadline (contracts/AppealCourt.sol#173)
+AppealCourt.commitVote(uint256,bytes32) (contracts/AppealCourt.sol#193-208) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= a.commitEnd (contracts/AppealCourt.sol#195)
+AppealCourt.revealVote(uint256,bool,bytes32) (contracts/AppealCourt.sol#213-226) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < a.commitEnd || block.timestamp >= a.revealEnd (contracts/AppealCourt.sol#215)
+AppealCourt.resolve(uint256) (contracts/AppealCourt.sol#231-260) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < a.revealEnd (contracts/AppealCourt.sol#233)
+ModerationEngine.submitDecisionBySig(uint256,bytes32,bytes32,uint16,uint8,uint256,bytes) (contracts/ModerationEngine.sol#141-156) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > deadline (contracts/ModerationEngine.sol#150)
+ModerationEngine.getDecision(uint256) (contracts/ModerationEngine.sol#190-194) uses timestamp for comparisons
+	Dangerous comparisons:
+	- d.decidedAt == 0 (contracts/ModerationEngine.sol#192)
+PostRegistry.finalizeExpired(uint256) (contracts/PostRegistry.sol#66-70) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp <= deadline (contracts/PostRegistry.sol#68)
+PostRegistry.getPost(uint256) (contracts/PostRegistry.sol#90-94) uses timestamp for comparisons
+	Dangerous comparisons:
+	- p.state == PostState.None (contracts/PostRegistry.sol#92)
+PostRegistry.verifyContent(uint256,bytes32,string) (contracts/PostRegistry.sol#108-110) uses timestamp for comparisons
+	Dangerous comparisons:
+	- _posts[postId].contentHash == keccak256(bytes)(abi.encodePacked(salt,text)) (contracts/PostRegistry.sol#109)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in AppealCourt.withdraw() (contracts/AppealCourt.sol#263-270):
+	- (ok,None) = address(msg.sender).call{value: amount}() (contracts/AppealCourt.sol#267)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (30 contracts with 102 detectors), 13 result(s) found

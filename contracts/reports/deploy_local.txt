@@ -1,0 +1,27 @@
+мережа localhost, деплоєр 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266, оракул 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "oracle": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "PostRegistry": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "ModerationEngine": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "AppealCourt": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  "stubModelId": "0xbc6f0a437e945138fbbc235e3b42a324e7639dc5374f9847ce092d47ede809dc",
+  "params": {
+    "appealStake": "10000000000000000",
+    "jurorBond": "50000000000000000",
+    "commitPeriod": "86400",
+    "revealPeriod": "86400",
+    "maxJurors": "5",
+    "quorum": "3",
+    "minReputation": "0"
+  },
+  "startBlock": 0,
+  "deployedAt": "2026-12-21T18:44:34.615Z",
+  "deployTx": {
+    "PostRegistry": "0x92f838e623368571f0ba011076af7cae8aca87eba3aaacb5c5f51272fdc6fee3",
+    "ModerationEngine": "0x5a558d4f687a1cc8def98308807e6282e441f06a979f8da3c65df64147d1e23c",
+    "AppealCourt": "0x98a36724947904da704a8fc0a4512ecde6f9fd9e0d5fe0249394e287f533dfcf"
+  }
+}

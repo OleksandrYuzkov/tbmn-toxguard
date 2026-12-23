@@ -1,0 +1,284 @@
+{
+  "experiment": "cost",
+  "load": {
+    "postsPerDay": 1000,
+    "hiddenShare": 0.1,
+    "appealShare": 0.2
+  },
+  "gas": {
+    "post": 263330,
+    "appeal": 1252039
+  },
+  "samples": [
+    {
+      "at": "2026-12-22T21:59:22.943Z",
+      "usd": {
+        "eth": 1548.16,
+        "pol": 0.0572
+      },
+      "networks": {
+        "ethereum": {
+          "gasPriceGwei": 0.328013445,
+          "postNative": 0.00008637578047185,
+          "appealNative": 0.000410685625664355,
+          "postUsd": 0.1337235282952993,
+          "appealUsd": 0.6358070582285279,
+          "monthUsd": 4393.190083796096,
+          "token": "ETH"
+        },
+        "arbitrum": {
+          "gasPriceGwei": 0.02,
+          "postNative": 0.00000529858,
+          "appealNative": 0.00002518304,
+          "postUsd": 0.0082030496128,
+          "appealUsd": 0.0389873752064,
+          "monthUsd": 269.48391350784,
+          "token": "ETH"
+        },
+        "optimism": {
+          "gasPriceGwei": 0.001014293,
+          "postNative": 2.83396526744e-7,
+          "appealNative": 0.000001339722608803,
+          "postUsd": 0.0004387431668439911,
+          "appealUsd": 0.0020741049540444526,
+          "monthUsd": 14.406757977746407,
+          "token": "ETH"
+        },
+        "base": {
+          "gasPriceGwei": 0.006,
+          "postNative": 0.000001591602102611,
+          "appealNative": 0.000007561985468165,
+          "postUsd": 0.002464054711178246,
+          "appealUsd": 0.011707163422394327,
+          "monthUsd": 80.94593938878397,
+          "token": "ETH"
+        },
+        "polygon": {
+          "gasPriceGwei": 280,
+          "postNative": 0.0737324,
+          "appealNative": 0.35057092,
+          "postUsd": 0.00421749328,
+          "appealUsd": 0.020052656624,
+          "monthUsd": 138.5563923744,
+          "token": "POL"
+        }
+      }
+    },
+    {
+      "at": "2026-12-22T22:00:26.739Z",
+      "usd": {
+        "eth": 1547.95,
+        "pol": 0.057199
+      },
+      "networks": {
+        "ethereum": {
+          "gasPriceGwei": 0.332779349,
+          "postNative": 0.00008763078597217,
+          "appealNative": 0.000416652723342611,
+          "postUsd": 0.13564807514562055,
+          "appealUsd": 0.6449575830981947,
+          "monthUsd": 4456.416804227533,
+          "token": "ETH"
+        },
+        "arbitrum": {
+          "gasPriceGwei": 0.02038,
+          "postNative": 0.0000053993753,
+          "appealNative": 0.00002566149738,
+          "postUsd": 0.008357962995635,
+          "appealUsd": 0.039722714869371,
+          "monthUsd": 274.57251879067263,
+          "token": "ETH"
+        },
+        "optimism": {
+          "gasPriceGwei": 0.001014248,
+          "postNative": 2.83235735813e-7,
+          "appealNative": 0.000001339028685557,
+          "postUsd": 0.00043843475725173335,
+          "appealUsd": 0.0020727494538079583,
+          "monthUsd": 14.396692389836776,
+          "token": "ETH"
+        },
+        "base": {
+          "gasPriceGwei": 0.006075826,
+          "postNative": 0.000001612326775222,
+          "appealNative": 0.000007660164878868,
+          "postUsd": 0.002495801231704895,
+          "appealUsd": 0.01185755222424372,
+          "monthUsd": 81.98856828569308,
+          "token": "ETH"
+        },
+        "polygon": {
+          "gasPriceGwei": 280,
+          "postNative": 0.0737324,
+          "appealNative": 0.35057092,
+          "postUsd": 0.0042174195476,
+          "appealUsd": 0.02005230605308,
+          "monthUsd": 138.55397005984798,
+          "token": "POL"
+        }
+      }
+    },
+    {
+      "at": "2026-12-22T22:01:30.282Z",
+      "usd": {
+        "eth": 1548.26,
+        "pol": 0.057229
+      },
+      "networks": {
+        "ethereum": {
+          "gasPriceGwei": 0.326930183,
+          "postNative": 0.00008609052508939,
+          "appealNative": 0.000409329339393137,
+          "postUsd": 0.13329051637489897,
+          "appealUsd": 0.6337482430088183,
+          "monthUsd": 4378.96443705226,
+          "token": "ETH"
+        },
+        "arbitrum": {
+          "gasPriceGwei": 0.020052,
+          "postNative": 0.000005312436516,
+          "appealNative": 0.000025249257828,
+          "postUsd": 0.00822503296026216,
+          "appealUsd": 0.03909241592477928,
+          "monthUsd": 270.20643836273234,
+          "token": "ETH"
+        },
+        "optimism": {
+          "gasPriceGwei": 0.001013939,
+          "postNative": 2.84179376153e-7,
+          "appealNative": 0.000001343029627555,
+          "postUsd": 0.00043998356092264375,
+          "appealUsd": 0.0020793590511583044,
+          "monthUsd": 14.447122258374295,
+          "token": "ETH"
+        },
+        "base": {
+          "gasPriceGwei": 0.006000313,
+          "postNative": 0.000001590289358733,
+          "appealNative": 0.000007556504909022,
+          "postUsd": 0.002462181402551955,
+          "appealUsd": 0.011699434290442403,
+          "monthUsd": 80.8851026508241,
+          "token": "ETH"
+        },
+        "polygon": {
+          "gasPriceGwei": 276.000100203,
+          "postNative": 0.07267910638645599,
+          "appealNative": 0.3455628894580639,
+          "postUsd": 0.004159352579390489,
+          "appealUsd": 0.01977621860079554,
+          "monthUsd": 136.64630854219203,
+          "token": "POL"
+        }
+      }
+    },
+    {
+      "at": "2026-12-22T22:02:33.789Z",
+      "usd": {
+        "eth": 1548.41,
+        "pol": 0.057252
+      },
+      "networks": {
+        "ethereum": {
+          "gasPriceGwei": 0.296158896,
+          "postNative": 0.00007798752208368,
+          "appealNative": 0.000370802487988944,
+          "postUsd": 0.12075665906959095,
+          "appealUsd": 0.5741542804269608,
+          "monthUsd": 3967.1923403439046,
+          "token": "ETH"
+        },
+        "arbitrum": {
+          "gasPriceGwei": 0.02,
+          "postNative": 0.0000053316,
+          "appealNative": 0.00002533032,
+          "postUsd": 0.008255502756,
+          "appealUsd": 0.0392217207912,
+          "monthUsd": 271.19811515471997,
+          "token": "ETH"
+        },
+        "optimism": {
+          "gasPriceGwei": 0.001013828,
+          "postNative": 2.85981255738e-7,
+          "appealNative": 0.000001350729196015,
+          "postUsd": 0.0004428162361972766,
+          "appealUsd": 0.002091482594401586,
+          "monthUsd": 14.539376642559247,
+          "token": "ETH"
+        },
+        "base": {
+          "gasPriceGwei": 0.006337845,
+          "postNative": 0.000001680067753801,
+          "appealNative": 0.000007982844172286,
+          "postUsd": 0.0026014337106630065,
+          "appealUsd": 0.012360715744809365,
+          "monthUsd": 85.4594407667758,
+          "token": "ETH"
+        },
+        "polygon": {
+          "gasPriceGwei": 276.000100203,
+          "postNative": 0.07267910638645599,
+          "appealNative": 0.3455628894580639,
+          "postUsd": 0.004161024198837378,
+          "appealUsd": 0.019784166547253075,
+          "monthUsd": 136.7012258934732,
+          "token": "POL"
+        }
+      }
+    },
+    {
+      "at": "2026-12-22T22:03:37.432Z",
+      "usd": {
+        "eth": 1548.04,
+        "pol": 0.057385
+      },
+      "networks": {
+        "ethereum": {
+          "gasPriceGwei": 0.354218253,
+          "postNative": 0.00009327629256249,
+          "appealNative": 0.000443495067267867,
+          "postUsd": 0.144395431938437,
+          "appealUsd": 0.6865481039333489,
+          "monthUsd": 4743.791820513119,
+          "token": "ETH"
+        },
+        "arbitrum": {
+          "gasPriceGwei": 0.020124,
+          "postNative": 0.000005364172944,
+          "appealNative": 0.000025487206992,
+          "postUsd": 0.00830395428422976,
+          "appealUsd": 0.03945521591189568,
+          "monthUsd": 272.7917580740302,
+          "token": "ETH"
+        },
+        "optimism": {
+          "gasPriceGwei": 0.001014417,
+          "postNative": 2.83867084494e-7,
+          "appealNative": 0.000001341752428481,
+          "postUsd": 0.0004394376014800918,
+          "appealUsd": 0.002077086429385727,
+          "monthUsd": 14.429379902034189,
+          "token": "ETH"
+        },
+        "base": {
+          "gasPriceGwei": 0.006662352,
+          "postNative": 0.000001767044676693,
+          "appealNative": 0.000008395665592234,
+          "postUsd": 0.002735455841307832,
+          "appealUsd": 0.01299682616340192,
+          "monthUsd": 89.8617709372761,
+          "token": "ETH"
+        },
+        "polygon": {
+          "gasPriceGwei": 276.000100203,
+          "postNative": 0.07267910638645599,
+          "appealNative": 0.3455628894580639,
+          "postUsd": 0.004170690519986776,
+          "appealUsd": 0.019830126411550998,
+          "monthUsd": 137.01879144653392,
+          "token": "POL"
+        }
+      }
+    }
+  ]
+}

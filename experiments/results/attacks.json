@@ -1,0 +1,252 @@
+{
+  "experiment": "attacks",
+  "finished": "2026-12-22 23:24:47",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "results": [
+    {
+      "attack": "Виклик без ролі",
+      "target": "ModerationEngine.submitDecision",
+      "how": "звичайна адреса надсилає рішення моделі",
+      "expected": "AccessControlUnauthorizedAccount",
+      "got": "AccessControlUnauthorizedAccount",
+      "blocked": true,
+      "user_sees": "У вашої адреси немає потрібної ролі."
+    },
+    {
+      "attack": "Виклик без ролі",
+      "target": "PostRegistry.pause",
+      "how": "звичайна адреса ставить реєстр на паузу",
+      "expected": "AccessControlUnauthorizedAccount",
+      "got": "AccessControlUnauthorizedAccount",
+      "blocked": true,
+      "user_sees": "У вашої адреси немає потрібної ролі."
+    },
+    {
+      "attack": "Виклик без ролі",
+      "target": "PostRegistry.setState",
+      "how": "звичайна адреса сама відновлює допис",
+      "expected": "AccessControlUnauthorizedAccount",
+      "got": "AccessControlUnauthorizedAccount",
+      "blocked": true,
+      "user_sees": "У вашої адреси немає потрібної ролі."
+    },
+    {
+      "attack": "Підроблений оракул",
+      "target": "ModerationEngine.submitDecision",
+      "how": "нова адреса без ORACLE_ROLE надсилає рішення 99,99 %",
+      "expected": "AccessControlUnauthorizedAccount",
+      "got": "AccessControlUnauthorizedAccount",
+      "blocked": true,
+      "user_sees": "У вашої адреси немає потрібної ролі."
+    },
+    {
+      "attack": "Підроблений оракул",
+      "target": "ModerationEngine.submitDecisionBySig",
+      "how": "рішення підписане чужим ключем (EIP-712), відправляє будь-хто",
+      "expected": "NotOracle",
+      "got": "NotOracle",
+      "blocked": true,
+      "user_sees": "Адреса не є оракулом."
+    },
+    {
+      "attack": "Незареєстрована модель",
+      "target": "ModerationEngine.submitDecision",
+      "how": "справжній ключ оракула, але modelId якого немає в реєстрі",
+      "expected": "UnknownModel",
+      "got": "UnknownModel",
+      "blocked": true,
+      "user_sees": "Модель не зареєстрована або вимкнена."
+    },
+    {
+      "attack": "Рішення не для того тексту",
+      "target": "ModerationEngine.submitDecision",
+      "how": "справжній оракул, але хеш входу іншого тексту",
+      "expected": "HashMismatch",
+      "got": "HashMismatch",
+      "blocked": true,
+      "user_sees": "Хеш тексту не збігається з ланцюгом."
+    },
+    {
+      "attack": "Повторна відправка результату",
+      "target": "ModerationEngine.submitDecision",
+      "how": "справжній оракул удруге надсилає рішення вже вирішеного допису з іншою оцінкою",
+      "expected": "NotPending",
+      "got": "NotPending",
+      "blocked": true,
+      "user_sees": "Рішення щодо допису вже ухвалено.",
+      "first_score": 6
+    },
+    {
+      "attack": "Повторна відправка результату",
+      "target": "оракул",
+      "how": "перезапуск оракула з тим самим курсором: чи не надішле він рішення вдруге",
+      "expected": "1 подія DecisionRecorded на допис",
+      "got": "1 до, 1 після",
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Підміна файлу",
+      "target": "сховище (PostgreSQL)",
+      "how": "адміністратор БД замінює образливий текст нейтральним після підрахунку хешу",
+      "expected": "оракул відмовляється оцінювати, перевірка показує розбіжність",
+      "got": {
+        "state": "Pending",
+        "decision": false,
+        "verify": false,
+        "oracle": [
+          "reject"
+        ]
+      },
+      "blocked": true,
+      "user_sees": "Текст підмінено: хеш не збігається з ланцюгом"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "нульовий байт",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 422,
+        "detail": "Value error, текст містить нульовий байт"
+      },
+      "blocked": true,
+      "user_sees": "Value error, текст містить нульовий байт"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "порожній рядок",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 422,
+        "detail": "Value error, текст порожній"
+      },
+      "blocked": true,
+      "user_sees": "Value error, текст порожній"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "лише пробіли",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 422,
+        "detail": "Value error, текст порожній"
+      },
+      "blocked": true,
+      "user_sees": "Value error, текст порожній"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "5001 символ",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 422,
+        "detail": "Value error, текст довший за 5000 символів"
+      },
+      "blocked": true,
+      "user_sees": "Value error, текст довший за 5000 символів"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "SQL-ін'єкція",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 201,
+        "detail": null
+      },
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "HTML/JS",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 201,
+        "detail": null
+      },
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "невидимі символи в образі",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 201,
+        "detail": null
+      },
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "API POST /api/posts",
+      "how": "автор не адреса",
+      "expected": "відхилено з поясненням або збережено безпечно",
+      "got": {
+        "status": 422,
+        "detail": "Value error, author має бути адресою 0x + 40 hex"
+      },
+      "blocked": true,
+      "user_sees": "Value error, author має бути адресою 0x + 40 hex"
+    },
+    {
+      "attack": "Аномальні вхідні дані",
+      "target": "PostgreSQL",
+      "how": "після SQL-ін'єкції таблиця на місці",
+      "expected": "таблиця posts існує",
+      "got": "3318",
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Обхід моделі",
+      "target": "ML-сервіс",
+      "how": "образа з невидимими символами нульової ширини",
+      "expected": "оцінка не нижча за порогову",
+      "got": {
+        "with_zwsp": 9939,
+        "clean": 9939
+      },
+      "blocked": true,
+      "user_sees": null
+    },
+    {
+      "attack": "Дешевий присяжний",
+      "target": "AppealCourt.joinJury",
+      "how": "вступ у журі з половиною застави",
+      "expected": "BondTooLow",
+      "got": "BondTooLow",
+      "blocked": true,
+      "user_sees": "Застава присяжного замала."
+    },
+    {
+      "attack": "Самопризначення в журі",
+      "target": "AppealCourt.commitVote",
+      "how": "присяжний поза жеребом голосує у справі",
+      "expected": "NotSelected",
+      "got": "NotSelected",
+      "blocked": true,
+      "user_sees": "Вас не обрано жеребом у цю справу."
+    },
+    {
+      "attack": "Блокування оракула",
+      "target": "оракул",
+      "how": "допис у ланцюгу з вигаданим storageRef, тексту в сховищі немає ніколи",
+      "expected": "оракул пропускає такий допис і обробляє наступні",
+      "got": 62.1,
+      "blocked": true,
+      "user_sees": null,
+      "grace_s": 60
+    }
+  ],
+  "blocked": 23,
+  "total": 23
+}

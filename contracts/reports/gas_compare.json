@@ -1,0 +1,12 @@
+{
+  "createPost": {
+    "before": 218294,
+    "after": 105708,
+    "savedPct": 51.6
+  },
+  "submitDecision": {
+    "before": 228177,
+    "after": 123422,
+    "savedPct": 45.9
+  }
+}

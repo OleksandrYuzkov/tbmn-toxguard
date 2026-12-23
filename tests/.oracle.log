@@ -1,0 +1,4 @@
+2026-12-22 08:37:04,976 INFO оракул 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 слухає PostCreated, ML http://127.0.0.1:8001
+2026-12-22 08:37:19,048 INFO HTTP Request: POST http://127.0.0.1:8001/predict "HTTP/1.1 200 OK"
+2026-12-22 08:37:19,089 INFO допис 143: score 27 bps, мітки 000000, tx 0xe8350a012b84315b01c06b180ee62ee996f14ee3170ad17b01b396d366c44fa0
+2026-12-22 08:37:19,096 INFO блоки 309-309: {'from': 309, 'to': 309, 'events': 1, 'decision': 1}

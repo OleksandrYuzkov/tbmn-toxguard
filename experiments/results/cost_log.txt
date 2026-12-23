@@ -1,0 +1,6 @@
+0 {"ethereum":4393.19,"arbitrum":269.48,"optimism":14.41,"base":80.95,"polygon":138.56}
+1 {"ethereum":4456.42,"arbitrum":274.57,"optimism":14.4,"base":81.99,"polygon":138.55}
+2 {"ethereum":4378.96,"arbitrum":270.21,"optimism":14.45,"base":80.89,"polygon":136.65}
+3 {"ethereum":3967.19,"arbitrum":271.2,"optimism":14.54,"base":85.46,"polygon":136.7}
+4 {"ethereum":4743.79,"arbitrum":272.79,"optimism":14.43,"base":89.86,"polygon":137.02}
+збережено C:\Users\yuzko\Desktop\uni\TBMN\LAB\experiments\results\cost.json

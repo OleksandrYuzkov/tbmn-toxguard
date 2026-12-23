@@ -1,0 +1,667 @@
+{
+  "experiment": "scenario",
+  "finished": "2026-12-22 23:25:33",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "runs": [
+    {
+      "post": 3517,
+      "final_state": "Restored",
+      "steps": [
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.021651299990480766,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.022318500006804243,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.023888600000645965,
+          "gas": 102435
+        },
+        {
+          "step": "API: збереження тексту",
+          "component": "API і БД",
+          "s": 0.022793999989517033
+        },
+        {
+          "step": "createPost",
+          "component": "ланцюг",
+          "s": 0.02162859999225475
+        },
+        {
+          "step": "API: зв'язок з postId",
+          "component": "API і БД",
+          "s": 0.016918900015298277
+        },
+        {
+          "step": "оракул: подія -> модель -> submitDecision",
+          "component": "оракул і модель",
+          "s": 2.1062185000046156
+        },
+        {
+          "step": "LIME-пояснення",
+          "component": "оракул і модель",
+          "s": 5.951354499993613
+        },
+        {
+          "step": "openAppeal",
+          "component": "ланцюг",
+          "s": 0.052846500009763986,
+          "gas": 437829
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02477369998814538,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.022823500010417774,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02261530002579093,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02482740001869388,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.0249519000062719,
+          "gas": 53009
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.022904699988430366,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02139890001853928,
+          "gas": 55559
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.025605700007872656,
+          "gas": 55549
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.022474900004453957,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.022237900004256517,
+          "gas": 55571
+        },
+        {
+          "step": "resolve",
+          "component": "ланцюг",
+          "s": 0.03490120000788011,
+          "gas": 275570
+        },
+        {
+          "step": "withdraw",
+          "component": "ланцюг",
+          "s": 0.026007600012235343,
+          "gas": 32395
+        }
+      ],
+      "active_s": 8.535142100095982,
+      "score_bps": 9026
+    },
+    {
+      "post": 3518,
+      "final_state": "Restored",
+      "steps": [
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.027472300018416718,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.023180199990747496,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.025356800004374236,
+          "gas": 102435
+        },
+        {
+          "step": "API: збереження тексту",
+          "component": "API і БД",
+          "s": 0.006027600000379607
+        },
+        {
+          "step": "createPost",
+          "component": "ланцюг",
+          "s": 0.023788999998942018
+        },
+        {
+          "step": "API: зв'язок з postId",
+          "component": "API і БД",
+          "s": 0.016861100011738017
+        },
+        {
+          "step": "оракул: подія -> модель -> submitDecision",
+          "component": "оракул і модель",
+          "s": 1.5933714999991935
+        },
+        {
+          "step": "LIME-пояснення",
+          "component": "оракул і модель",
+          "s": 5.577324400015641
+        },
+        {
+          "step": "openAppeal",
+          "component": "ланцюг",
+          "s": 0.05175409998628311,
+          "gas": 439897
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.028298000019276515,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.03028239999548532,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.030399000010220334,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.027687800000421703,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.029502199991839007,
+          "gas": 53009
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02837580000050366,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.027199600008316338,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.026636599999619648,
+          "gas": 55549
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02646140000433661,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.030235799989895895,
+          "gas": 55571
+        },
+        {
+          "step": "resolve",
+          "component": "ланцюг",
+          "s": 0.037237800017464906,
+          "gas": 275570
+        },
+        {
+          "step": "withdraw",
+          "component": "ланцюг",
+          "s": 0.02499320000060834,
+          "gas": 32395
+        }
+      ],
+      "active_s": 7.692446600063704,
+      "score_bps": 8988
+    },
+    {
+      "post": 3519,
+      "final_state": "Restored",
+      "steps": [
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.026034400012576953,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.025607300020055845,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.02561989999958314,
+          "gas": 102435
+        },
+        {
+          "step": "API: збереження тексту",
+          "component": "API і БД",
+          "s": 0.006644600012805313
+        },
+        {
+          "step": "createPost",
+          "component": "ланцюг",
+          "s": 0.06546499999240041
+        },
+        {
+          "step": "API: зв'язок з postId",
+          "component": "API і БД",
+          "s": 0.06690820000949316
+        },
+        {
+          "step": "оракул: подія -> модель -> submitDecision",
+          "component": "оракул і модель",
+          "s": 1.7401180999877397
+        },
+        {
+          "step": "LIME-пояснення",
+          "component": "оракул і модель",
+          "s": 7.03876080000191
+        },
+        {
+          "step": "openAppeal",
+          "component": "ланцюг",
+          "s": 0.051373900001635775,
+          "gas": 438863
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02333070000167936,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02201499999500811,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.022864400001708418,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.022154900012537837,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.023606700007803738,
+          "gas": 53009
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.021547699987422675,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02081489999545738,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.023183100012829527,
+          "gas": 55549
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02345349997631274,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.019809799996437505,
+          "gas": 55559
+        },
+        {
+          "step": "resolve",
+          "component": "ланцюг",
+          "s": 0.033141099993372336,
+          "gas": 292670
+        },
+        {
+          "step": "withdraw",
+          "component": "ланцюг",
+          "s": 0.020975699997507036,
+          "gas": 32395
+        }
+      ],
+      "active_s": 9.323429700016277,
+      "score_bps": 8801
+    },
+    {
+      "post": 3520,
+      "final_state": "Restored",
+      "steps": [
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.019565599999623373,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.01970979999168776,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.02012010000180453,
+          "gas": 102435
+        },
+        {
+          "step": "API: збереження тексту",
+          "component": "API і БД",
+          "s": 0.005720999994082376
+        },
+        {
+          "step": "createPost",
+          "component": "ланцюг",
+          "s": 0.021648599999025464
+        },
+        {
+          "step": "API: зв'язок з postId",
+          "component": "API і БД",
+          "s": 0.016507699998328462
+        },
+        {
+          "step": "оракул: подія -> модель -> submitDecision",
+          "component": "оракул і модель",
+          "s": 0.517847500013886
+        },
+        {
+          "step": "LIME-пояснення",
+          "component": "оракул і модель",
+          "s": 5.806271200010087
+        },
+        {
+          "step": "openAppeal",
+          "component": "ланцюг",
+          "s": 0.05833960001473315,
+          "gas": 437829
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02324029998271726,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02147750000585802,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.022297799994703382,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.023024699999950826,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.021445899998070672,
+          "gas": 53009
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.024558200006140396,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.021133300004294142,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02524059999268502,
+          "gas": 55549
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.0233779999834951,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.022086699987994507,
+          "gas": 55571
+        },
+        {
+          "step": "resolve",
+          "component": "ланцюг",
+          "s": 0.03159420000156388,
+          "gas": 275570
+        },
+        {
+          "step": "withdraw",
+          "component": "ланцюг",
+          "s": 0.023819000023650005,
+          "gas": 32395
+        }
+      ],
+      "active_s": 6.769027300004382,
+      "score_bps": 8948
+    },
+    {
+      "post": 3521,
+      "final_state": "Restored",
+      "steps": [
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.02141360001405701,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.02377369999885559,
+          "gas": 102435
+        },
+        {
+          "step": "joinJury",
+          "component": "ланцюг",
+          "s": 0.019964100007200614,
+          "gas": 102435
+        },
+        {
+          "step": "API: збереження тексту",
+          "component": "API і БД",
+          "s": 0.005820299993501976
+        },
+        {
+          "step": "createPost",
+          "component": "ланцюг",
+          "s": 0.023214799992274493
+        },
+        {
+          "step": "API: зв'язок з postId",
+          "component": "API і БД",
+          "s": 0.016875800007255748
+        },
+        {
+          "step": "оракул: подія -> модель -> submitDecision",
+          "component": "оракул і модель",
+          "s": 1.7336255999980494
+        },
+        {
+          "step": "LIME-пояснення",
+          "component": "оракул і модель",
+          "s": 5.588005300000077
+        },
+        {
+          "step": "openAppeal",
+          "component": "ланцюг",
+          "s": 0.05698419999680482,
+          "gas": 438863
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.021411499998066574,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.027702499995939434,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.02136310000787489,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.022116899985121563,
+          "gas": 53009
+        },
+        {
+          "step": "commitVote",
+          "component": "ланцюг",
+          "s": 0.023613299999851733,
+          "gas": 53009
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02212349997716956,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.021876599988900125,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02134420000948012,
+          "gas": 55549
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.0214583000051789,
+          "gas": 55571
+        },
+        {
+          "step": "revealVote",
+          "component": "ланцюг",
+          "s": 0.02348479998181574,
+          "gas": 55571
+        },
+        {
+          "step": "resolve",
+          "component": "ланцюг",
+          "s": 0.03186509999795817,
+          "gas": 292670
+        },
+        {
+          "step": "withdraw",
+          "component": "ланцюг",
+          "s": 0.025088099995628,
+          "gas": 32395
+        }
+      ],
+      "active_s": 7.773125299951062,
+      "score_bps": 8897
+    }
+  ],
+  "phase_period_s_local": 120,
+  "phase_period_s_real": 86400,
+  "active": {
+    "n": 5,
+    "mean": 8.01863420002628,
+    "std": 0.9614392963932235,
+    "median": 7.773125299951062,
+    "p95": 9.165772180032217,
+    "min": 6.769027300004382,
+    "max": 9.323429700016277,
+    "ci95": [
+      6.824849639236454,
+      9.212418760816107
+    ]
+  }
+}

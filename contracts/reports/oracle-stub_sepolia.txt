@@ -1,0 +1,8 @@
+оракул 0xd64d8a0aB9F8f554605000ee3710543d8B74b034, мережа sepolia, режим push
+допис 1: score 300 bps, мітки 000000, tx 0x7f94b116cc1258c06d03c879cbaf4634cd873af04dc1d4885fc51e052c342e63
+допис 2: score 300 bps, мітки 000000, tx 0xcace0708a3791f0231c5d0df985dbdefd7f06482adf71495e1a9b3b7e28d77ca
+допис 3: score 7300 bps, мітки 010001, tx 0x295da7e752c4ba22375a895d8aecc8a63df983a3d10cc4424e93cea5d8c840c2
+допис 4: score 300 bps, мітки 000000, tx 0x1f19afb3888c17e1fb5ad6918754cff13af19eca98f4a81c6582e7613968b783
+допис 5: score 7300 bps, мітки 010001, tx 0x2e273c20f614695627f118c0b11a96d1d1f6883dc3a8c979643123438ccbb0f2
+допис 6: score 300 bps, мітки 000000, tx 0x020432d78a82c6a05847c36240cefd9a29521a5d9b947f8560411f82bc2e1866
+оброблено подій 6, записано рішень 6
